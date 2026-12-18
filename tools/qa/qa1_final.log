@@ -1,0 +1,42 @@
+PASS 1440px overflow=0 overflow 0
+PASS 1440px filter bar visible, 7 chips [True, 36, 7]
+PASS 1440px no js errors/http errors []
+PASS 1024px overflow=0 overflow 0
+PASS 1024px filter bar visible, 7 chips [True, 80, 7]
+PASS 1024px no js errors/http errors []
+PASS 768px overflow=0 overflow 0
+PASS 768px filter bar visible, 7 chips [True, 96, 7]
+PASS 768px no js errors/http errors []
+PASS 390px overflow=0 overflow 0
+PASS 390px filter bar visible, 7 chips [True, 48, 7]
+PASS 390px no js errors/http errors []
+PASS 320px overflow=0 overflow 0
+PASS 320px filter bar visible, 7 chips [True, 48, 7]
+PASS 320px no js errors/http errors []
+PASS default: All Projects selected, 17 cards, counter "1 of 17" 1 of 17
+PASS filter AI & Software: cards = 6 in original order ['MoodChanger', 'CAIPO', 'MoodChanger for Pets', 'FloBrain', 'FloTravel', 'Athletic Performance Intelligence'] | 1 of 6 | Showing 6 projects in AI & Software
+PASS filter AI & Software: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 3, 'playingHidden': 0}
+PASS filter Robotics: cards = 2 in original order ['Humanoid Robots', 'TARRL'] | 2 projects | Showing 2 projects in Robotics
+PASS filter Robotics: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 2, 'playingHidden': 0}
+PASS filter Space: cards = 3 in original order ['Space Ventures Institute', 'Cosmos Intelligence', 'Space Buddy'] | 3 projects | Showing 3 projects in Space
+PASS filter Space: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 3, 'playingHidden': 0}
+PASS filter Research & Institutes: cards = 2 in original order ['Hephaestus International', 'Legal & Ethics Ventures Institute'] | 2 projects | Showing 2 projects in Research & Institutes
+PASS filter Research & Institutes: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 2, 'playingHidden': 0}
+PASS filter Design & Creative: cards = 2 in original order ['FloStudios', 'Connecting The Dots'] | 2 projects | Showing 2 projects in Design & Creative
+PASS filter Design & Creative: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 2, 'playingHidden': 0}
+PASS filter Group & Global Hubs: cards = 2 in original order ['FloLabs Innovations Group', 'FloLabs International'] | 2 projects | Showing 2 projects in Group & Global Hubs
+PASS filter Group & Global Hubs: hidden cards hold no video, <=3 playing {'hiddenWithSrc': 0, 'playing': 2, 'playingHidden': 0}
+PASS back to All: 17 cards 
+PASS no page reload while filtering ['http://127.0.0.1:8790/index.html']
+PASS keyboard: Tab to 2nd chip then Enter filters robotics ['robotics']
+PASS keyboard: Space activates next chip ['space']
+PASS keyboard: End/Home on rail ['17 of 17', True] ['1 of 17', True]
+PASS keyboard: ArrowRight advances 2 of 17
+PASS focus ring on card links (white outline + dark halo) ['solid', 'rgb(255, 255, 255)', 'rgba(16, 18, 20, 0.9) 0px 0px 0px 5px']
+PASS pause: playing before >0, none after, label flips, still shown 3 {'n': 0, 'label': 'Play card animations', 'cls': True, 'vidOpacity': '0'}
+PASS resume: videos play again {'n': 3, 'label': 'Pause card animations', 'op': '1'}
+PASS no js errors in functional run []
+PASS reduced motion: no video loaded/played, pause control hidden, stills shown {'withSrc': 0, 'pause': True, 'vidDisplay': 'none', 'bg': 'url("http://127.0.0.1:8790/media/img/fs_card.webp")'}
+PASS reduced motion: filter still works (instant) 
+PASS mp4 blocked: card stills remain, video stays transparent, no JS errors [[True, '0'], [True, '0'], [True, '0'], [True, '0']][]
+{"passed": 41, "total": 41}

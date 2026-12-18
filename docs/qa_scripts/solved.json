@@ -1,0 +1,226 @@
+{
+ "1": {
+  "name": "MoodChanger",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.474,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 4.59,
+  "chip": 5.48,
+  "changed": true,
+  "cost": 0.023399999999999997
+ },
+ "2": {
+  "name": "CAIPO",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 8.28,
+  "chip": 9.58,
+  "changed": false,
+  "cost": 0.0
+ },
+ "3": {
+  "name": "FloStudios",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.86
+  },
+  "top": 8.04,
+  "chip": 4.65,
+  "changed": true,
+  "cost": 0.037499999999999964
+ },
+ "4": {
+  "name": "Humanoid Robots",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 12.1,
+  "chip": 8.96,
+  "changed": false,
+  "cost": 0.0
+ },
+ "5": {
+  "name": "Hephaestus International",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 6.35,
+  "chip": 5.51,
+  "changed": false,
+  "cost": 0.0
+ },
+ "6": {
+  "name": "TARRL",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 12.16,
+  "chip": 11.77,
+  "changed": false,
+  "cost": 0.0
+ },
+ "7": {
+  "name": "FloLabs Innovations Group",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.6,
+   "tm": 0.314,
+   "t2": 0.1,
+   "b": 0.88
+  },
+  "top": 4.62,
+  "chip": 4.66,
+  "changed": true,
+  "cost": 0.06779999999999997
+ },
+ "8": {
+  "name": "FloLabs International",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.66,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.94
+  },
+  "top": 4.76,
+  "chip": 4.62,
+  "changed": true,
+  "cost": 0.11409999999999994
+ },
+ "10": {
+  "name": "FloBrain",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 7.5,
+  "chip": 10.37,
+  "changed": false,
+  "cost": 0.0
+ },
+ "11": {
+  "name": "Connecting The Dots",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 10.83,
+  "chip": 8.65,
+  "changed": false,
+  "cost": 0.0
+ },
+ "12": {
+  "name": "FloTravel",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 5.8,
+  "chip": 5.09,
+  "changed": false,
+  "cost": 0.0
+ },
+ "13": {
+  "name": "Legal & Ethics Ventures Institute",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 4.76,
+  "chip": 10.72,
+  "changed": false,
+  "cost": 0.0
+ },
+ "14": {
+  "name": "Space Ventures Institute",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.58,
+   "tm": 0.494,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 4.65,
+  "chip": 7.19,
+  "changed": true,
+  "cost": 0.03739999999999998
+ },
+ "15": {
+  "name": "Cosmos Intelligence",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.52,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 12.26,
+  "chip": 14.23,
+  "changed": false,
+  "cost": 0.0
+ },
+ "16": {
+  "name": "Space Buddy",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.54,
+   "tm": 0.294,
+   "t2": 0.1,
+   "b": 0.88
+  },
+  "top": 4.8,
+  "chip": 4.68,
+  "changed": true,
+  "cost": 0.05379999999999997
+ },
+ "17": {
+  "name": "Athletic Performance Intelligence",
+  "params": {
+   "t0": 0.76,
+   "t1": 0.56,
+   "tm": 0.494,
+   "t2": 0.1,
+   "b": 0.8
+  },
+  "top": 4.61,
+  "chip": 8.53,
+  "changed": true,
+  "cost": 0.033600000000000005
+ }
+}

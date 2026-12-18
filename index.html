@@ -1,0 +1,1261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="claude:search" content="Innovation Bootcamp University v15 final corrections preview">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Innovation Bootcamp University</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Innovation Bootcamp University connects structured education directly to real internships across AI, software, robotics, business, and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<link rel="preload" as="image" href="media/hero/meeting-1536.webp" type="image/webp" imagesrcset="media/hero/meeting-768.webp 768w, media/hero/meeting-1152.webp 1152w, media/hero/meeting-1536.webp 1536w" imagesizes="(max-width:1199px) 100vw, 61vw" fetchpriority="high">
+<style>
+:root{--img-cs_moodchanger:url(media/case-studies/posters/moodchanger.webp);--img-cs_caipo:url(media/case-studies/posters/caipo.webp);--img-cs_humanoid-robots:url(media/case-studies/posters/humanoid-robots.webp);--img-cs_hephaestus-international:url(media/case-studies/posters/hephaestus-international.webp);--img-cs_tarrl:url(media/case-studies/posters/tarrl.webp);--img-cs_flolabs-innovations-group:url(media/case-studies/posters/flolabs-innovations-group.webp);--img-cs_flolabs-international:url(media/case-studies/posters/flolabs-international.webp);--img-cs_moodchanger-for-pets:url(media/case-studies/posters/moodchanger-for-pets.webp);--img-cs_flobrain:url(media/case-studies/posters/flobrain.webp);--img-cs_connecting-the-dots:url(media/case-studies/posters/connecting-the-dots.webp);--img-cs_flotravel:url(media/case-studies/posters/flotravel.webp);--img-cs_legal-ethics-ventures-institute:url(media/case-studies/posters/legal-ethics-ventures-institute.webp);--img-cs_space-ventures-institute:url(media/case-studies/posters/space-ventures-institute.webp);--img-cs_space-buddy:url(media/case-studies/posters/space-buddy.webp);--img-cs_athletic-performance-intelligence:url(media/case-studies/posters/athletic-performance-intelligence.webp);--img-legal:url(media/img/legal.webp);--img-space:url(media/img/space.webp);--img-cosmos:url(media/img/cosmos.webp);--img-mcb_eeg:url(media/img/mcb_eeg.webp);--img-tw_desk:url(media/img/tw_desk.webp);--img-tw_caipo:url(media/img/tw_caipo.webp);--img-tw_call:url(media/img/tw_call.webp);--img-tw_g1:url(media/img/tw_g1.webp);--img-tw_eeg:url(media/img/tw_eeg.webp);--img-l_session:url(media/img/l_session.webp);--img-caipo_a:url(media/img/caipo_a.webp);--img-fs_card:url(media/img/fs_card.webp);--img-robot_card:url(media/img/robot_card.webp);--img-ctd_card:url(media/img/ctd_card.webp);--img-milky:url(media/img/milky.webp);--img-w_projects:url(media/img/w_projects.webp);--img-w_figroup:url(media/img/w_figroup.webp);--img-w_flostudios:url(media/img/w_flostudios.webp);}
+/* BCU homepage. Single file, no framework. Tokens first, components after. */
+:root{
+  --bg:#fff; --soft:#F5F6F7; --ink:#101214; --ink-2:#4B5258; --ink-3:#656C73; --line:#E1E4E7;
+  --brand:#067A94;            /* BCU teal, used sparingly (eyebrows, small links) */
+  --night:#0D0F11; --night-2:#171A1D; --on-night:#F2F3F4; --on-night-2:#A4ABB2;
+  --font:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --r-card:24px; --r-panel:28px; --r-pill:999px;
+  --pad:clamp(20px,3.8vw,56px);
+  --max:1440px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --head-h:64px;
+  interpolate-size:allow-keywords;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0D0F11; --soft:#14171A; --ink:#F2F3F4; --ink-2:#B1B7BD; --ink-3:#848B92; --line:#262A2E;
+  --brand:#4FC3DC; --night:#07090A; --night-2:#121518;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D0F11; --soft:#14171A; --ink:#F2F3F4; --ink-2:#B1B7BD; --ink-3:#848B92; --line:#262A2E;
+    --brand:#4FC3DC; --night:#07090A; --night-2:#121518;
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+h1,h2,h3,h4{margin:0;font-weight:400;text-wrap:balance}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:var(--r-pill);transition:top .2s}
+.skip:focus{top:12px}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---- layout ----------------------------------------------------------- */
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:max(var(--pad),env(safe-area-inset-left,0px)) max(var(--pad),env(safe-area-inset-right,0px))}
+.sec{padding-block:clamp(56px,8vw,112px)}
+.sec--soft{background:var(--soft)}
+.sec--tight{padding-block:clamp(40px,5vw,72px)}
+.hair{border:0;height:1px;background:var(--line);margin:0 var(--pad)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px;margin-bottom:clamp(28px,4vw,56px)}
+.sec-head>div{max-width:760px}
+.sec-sub{margin-top:14px;font-size:clamp(1.0625rem,1.5vw,1.375rem);line-height:1.45;color:var(--ink-2);max-width:62ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* ---- type scale ------------------------------------------------------- */
+h1{font-size:clamp(2.5rem,5.6vw,5rem);line-height:1.04;letter-spacing:-.03em}
+h2{font-size:clamp(1.875rem,3.4vw,3rem);line-height:1.1;letter-spacing:-.025em}
+h3{font-size:clamp(1.125rem,1.6vw,1.375rem);line-height:1.25;font-weight:500;letter-spacing:-.012em}
+.eyebrow{font-size:.9375rem;color:var(--ink-3);margin-bottom:14px;letter-spacing:0}
+.more{display:inline-flex;align-items:center;gap:4px;font-size:.9375rem;font-weight:500;color:var(--ink)}
+.chev{transition:transform .25s var(--ease)}
+a:hover .chev,a:focus-visible .chev{transform:translateX(4px)}
+
+/* ---- pills / buttons -------------------------------------------------- */
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border-radius:var(--r-pill);font-size:.9375rem;font-weight:500;line-height:1.2;border:1px solid transparent;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.pill--lg{padding:15px 28px;font-size:1rem}
+.pill--solid{background:var(--ink);color:var(--bg)}
+.pill--solid:hover{opacity:.86}
+.pill--line,.pill--glass{border-color:var(--line);color:var(--ink);background:transparent}
+.pill--line:hover,.pill--glass:hover{border-color:var(--ink)}
+.pill--light{background:#fff;color:#0D0F11}
+.pill--light:hover{background:#E9EBED}
+.pill--ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.22);backdrop-filter:blur(8px)}
+.pill--ghost:hover{background:rgba(255,255,255,.24)}
+.icon-btn,.round-btn{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;transition:background-color .2s,border-color .2s}
+.icon-btn:hover,.round-btn:hover:not(:disabled){border-color:var(--ink)}
+.round-btn:disabled{opacity:.35;cursor:default}
+.round-btn--dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* ---- header ----------------------------------------------------------- */
+.site-head{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--head-h);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,transform .35s var(--ease)}
+.site-head.is-scrolled{border-bottom-color:var(--line)}
+.site-head.is-hidden{transform:translateY(-100%)}
+.head-in{height:100%;max-width:var(--max);margin-inline:auto;padding-inline:max(var(--pad),env(safe-area-inset-left,0px)) max(var(--pad),env(safe-area-inset-right,0px));display:flex;align-items:center;gap:36px}
+.brand{display:flex;flex-direction:column;line-height:1.1;font-weight:500;font-size:1.0625rem;letter-spacing:-.015em}
+.brand small{font-size:.6875rem;font-weight:400;color:var(--ink-3);letter-spacing:.02em;margin-top:2px}
+.nav{display:flex;gap:6px}
+.nav a{padding:8px 12px;border-radius:var(--r-pill);font-size:.9375rem;font-weight:500;transition:background-color .2s}
+.nav a:hover{background:var(--soft)}
+.head-end{margin-left:auto;display:flex;align-items:center;gap:10px}
+.menu-btn{display:none}
+.i-sun{display:none}
+:root[data-theme="dark"] .i-sun{display:block}
+:root[data-theme="dark"] .i-moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .i-sun{display:block}:root:not([data-theme="light"]) .i-moon{display:none}}
+.menu{position:fixed;inset:var(--head-h) 0 0 0;z-index:40;background:var(--bg);padding:24px var(--pad) 40px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;transform:translateY(-12px);transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.menu[hidden]{display:none}
+.menu.is-open{opacity:1;transform:none}
+.menu nav{display:flex;flex-direction:column}
+.menu nav a{font-size:2rem;letter-spacing:-.025em;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu-cta{align-self:stretch;padding:16px}
+@media (max-width:899px){
+  .nav,.apply{display:none}
+  .menu-btn{display:inline-grid}
+  .head-in{gap:14px}
+  .head-end{gap:8px}
+}
+
+/* temporary-asset and status labels (visible on purpose) */
+.tmp{position:absolute;right:14px;bottom:14px;z-index:3;font-size:.6875rem;line-height:1;letter-spacing:.02em;padding:6px 9px;border-radius:var(--r-pill);background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px);pointer-events:none}
+.tmp--pending{background:rgba(255,255,255,.1);color:rgba(255,255,255,.72)}
+.status{display:flex;align-items:center;gap:8px;width:fit-content;font-size:.8125rem;line-height:1.2;padding:6px 12px;border-radius:var(--r-pill);border:1px dashed var(--ink-3);color:var(--ink-2);margin-bottom:18px}
+.status span{width:7px;height:7px;border-radius:50%;background:#C98A00}
+.status--new span{background:#C2410C}
+.night .status{border-color:rgba(255,255,255,.4);color:var(--on-night-2)}
+
+/* ---- media-card rail (case studies). One box size, six art treatments. ----- */
+.sec--rail{padding-bottom:clamp(40px,5vw,72px)}
+.rail{display:flex;gap:clamp(14px,1.6vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;padding:clamp(24px,3vw,40px) var(--pad) 8px;scroll-padding-inline:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:0 0 auto}
+.rail:focus-visible{outline-offset:-4px}
+.mcard{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:20px;width:clamp(284px,29vw,420px);height:clamp(560px,46vw,640px);padding:clamp(20px,1.8vw,28px);border-radius:var(--r-card);background:#101214;color:#fff}
+.mcard-art{position:absolute;inset:0;z-index:-1;transition:transform 1s var(--ease)}
+.mcard:hover .mcard-art{transform:scale(1.035)}
+.mcard-top{position:relative;z-index:2}
+.mcard-top h3{font-size:clamp(1.375rem,1.7vw,1.625rem);font-weight:500;letter-spacing:-.02em;line-height:1.15}
+.mcard-cat{margin:0 0 10px !important;font-size:.75rem !important;letter-spacing:.08em;text-transform:uppercase;font-weight:500;opacity:.78 !important}
+.mcard-top p{margin-top:8px;font-size:1rem;line-height:1.45;opacity:.82;max-width:34ch}
+.mcard-foot{position:relative;z-index:2;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.tags{display:flex;flex-wrap:wrap;gap:6px;min-height:58px;align-content:flex-end}
+.tags li{font-size:.75rem;line-height:1.2;padding:5px 10px;border-radius:var(--r-pill);background:rgba(255,255,255,.16);color:inherit;backdrop-filter:blur(6px)}
+.mcard .pill--solid{background:#fff;color:#0D0F11;padding:11px 22px}
+.mcard .pill--solid:hover{background:#E9EBED;opacity:1}
+/* product: real product render on the light surface it was shot on */
+.mcard--product{background:var(--cbg,#ECECEE);color:#101214}
+.mcard--product .tags li{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mcard--product .pill--solid{background:#101214;color:#fff}.mcard--product .pill--solid:hover{background:#2A2E33}
+/* photo: full-bleed photography with a scrim for the type */
+.mcard{--px:var(--media-position-x,50%);--py:var(--media-position-y,50%);--ps:var(--media-scale,1)}
+.mcard--photo .mcard-art{background:var(--img) var(--px) var(--py)/var(--media-fit,cover) no-repeat;scale:var(--ps);filter:var(--media-filter,none)}
+.mcard--product .mcard-art{background:var(--img) 50% 50%/cover no-repeat}
+.mcard--photo .slide{position:absolute;inset:0;background:var(--img) var(--sp,var(--px) var(--py))/cover no-repeat;scale:var(--ss,1);transform-origin:var(--so,50% 50%);opacity:0;animation:xf var(--T,15s) ease-in-out infinite both;animation-delay:calc(var(--T,15s)*(var(--i)/var(--n) - .06))}
+.mcard--slides-2{--T:12s}.mcard--slides-3{--T:18s}
+.mcard--slides-2 .slide{animation-name:xf2}.mcard--slides-3 .slide{animation-name:xf3}
+@keyframes xf2{0%{opacity:0}6%{opacity:1}50%{opacity:1}56%{opacity:0}100%{opacity:0}}
+@keyframes xf3{0%{opacity:0}6%{opacity:1}33.3%{opacity:1}39.3%{opacity:0}100%{opacity:0}}
+.mcard.is-off .slide{animation-play-state:paused}
+.mcard .vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--px) var(--py);opacity:0;transition:opacity .6s var(--ease);pointer-events:none}
+.mcard .vid.is-live{opacity:1}
+.mcard .slide .vid{scale:calc(1 / var(--ss,1));transform-origin:var(--so,50% 50%)}
+@media (prefers-reduced-motion:reduce){.mcard--photo .slide{animation:none}.mcard--photo .slide:not(:first-child){display:none}.mcard--photo .slide:first-child{opacity:1}.mcard:hover .mcard-art{transform:none}.mcard .vid{display:none}}
+.mcard--photo::after,.mcard--band::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none}
+.mcard--photo::after{background:linear-gradient(180deg,rgba(0,0,0,.76) 0%,rgba(0,0,0,.52) 24%,rgba(0,0,0,.1) 50%,rgba(0,0,0,var(--scrim-b,.8)) 100%)}
+/* band: a wide photograph fades into the dark card */
+.mcard--band{background:#0F1113}
+.mcard--band .mcard-art{inset:0 0 auto 0;height:64%;background:var(--img) center/cover no-repeat;filter:brightness(1.75) contrast(1.08) saturate(1.15)}
+.mcard--band::after{background:linear-gradient(180deg,rgba(15,17,19,.55) 0%,rgba(15,17,19,.2) 24%,#0F1113 56%)}
+/* motif: TARRL's Texas-flag hero motif */
+.mcard--motif{background:#0B1226}
+.mcard--motif .mcard-art{display:block}
+.mcard--motif .mcard-art svg{width:100%;height:100%}
+.mcard--motif::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}
+/* plain: typographic card for projects with no verified image yet */
+.mcard--plain{background:#14171A;border:1px solid #23272B}
+.mcard--plain::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c)}
+.mcard--plain .mono{position:absolute;right:-.05em;top:30%;font-size:clamp(14rem,19vw,19rem);line-height:.8;letter-spacing:-.06em;color:var(--c);opacity:.22;font-weight:500}
+.mcard--plain .host{position:absolute;left:clamp(20px,1.8vw,28px);bottom:clamp(150px,13vw,170px);font-size:.8125rem;letter-spacing:.03em;color:var(--c);padding:5px 11px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);border-radius:var(--r-pill)}
+.rail-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.rail-count{font-size:.9375rem;color:var(--ink-3)}
+.rail-btns{display:flex;gap:10px}
+
+/* ---- tabbed careers --------------------------------------------------- */
+.ctabs{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.ctabs{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}}
+.ctab-list{display:flex;flex-direction:column}
+.ctab{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:20px 0;color:var(--ink-3);transition:color .25s}
+.ctab:last-child{border-bottom:1px solid var(--line)}
+.ctab-t{font-size:clamp(1.125rem,1.7vw,1.5rem);letter-spacing:-.015em;line-height:1.25}
+.ctab-n{font-size:.875rem}
+.ctab:hover{color:var(--ink)}
+.ctab[aria-selected="true"]{color:var(--ink)}
+.ctab[aria-selected="true"]{border-top-color:var(--ink)}
+.cpanel{padding:8px 0}
+.cpanel:not([hidden]){animation:rise .5s var(--ease)}
+.cpanel-sub{font-size:clamp(1.125rem,1.6vw,1.375rem);color:var(--ink-2);margin-bottom:20px}
+.roles{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.roles{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
+.roles li{padding:16px 0;border-top:1px solid var(--line);font-size:1.0625rem;line-height:1.35}
+@media (max-width:899px){
+  .ctab-list{flex-direction:row;overflow-x:auto;scrollbar-width:none;gap:8px}
+  .ctab-list::-webkit-scrollbar{display:none}
+  .ctab,.ctab:last-child{flex:0 0 auto;border:1px solid var(--line);border-radius:var(--r-pill);padding:10px 18px;flex-direction:row;gap:8px;align-items:center}
+  .ctab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .ctab-t{font-size:.9375rem;white-space:nowrap}
+  .ctab-n{display:none}
+}
+
+/* ---- testimonial panel (rounded, like the quote panel on About) ------- */
+.quote-panel{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr);background:var(--soft);border-radius:var(--r-panel);padding:clamp(24px,4vw,64px);align-items:center}
+@media (min-width:900px){.quote-panel{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.vframe{position:relative;overflow:hidden;border-radius:var(--r-card);aspect-ratio:16/9;background:#15181B}
+.vframe video{width:100%;height:100%;object-fit:contain;background:transparent}
+
+/* ---- FAQ -------------------------------------------------------------- */
+.faq-grid{display:grid;gap:28px clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.faq-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.faq-side{position:sticky;top:calc(var(--head-h) + 32px);align-self:start}}
+.faq+.faq{margin-top:40px}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;position:relative;padding:24px 56px 24px 0;font-size:clamp(1.125rem,1.7vw,1.5rem);line-height:1.3;letter-spacing:-.015em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(currentColor,currentColor) center/100% 1.6px no-repeat,linear-gradient(currentColor,currentColor) center/1.6px 100% no-repeat;transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details::details-content{block-size:0;overflow:clip;transition:block-size .4s var(--ease),content-visibility .4s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq-a{padding:0 56px 26px 0;color:var(--ink-2);font-size:1.0625rem;line-height:1.6;max-width:70ch}
+.faq-a ul{margin:8px 0 0 20px;list-style:disc}
+.faq-a li{padding:2px 0}
+
+/* ---- closing statement ------------------------------------------------ */
+.close{background:var(--soft);padding-block:clamp(72px,10vw,144px);text-align:left}
+.close h2{font-size:clamp(2.25rem,5vw,4.5rem);line-height:1.03;letter-spacing:-.035em;max-width:16ch}
+.close p{margin-top:22px;max-width:56ch;color:var(--ink-2);font-size:clamp(1.0625rem,1.5vw,1.3125rem);line-height:1.5}
+
+.signup{display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:520px;width:100%;align-self:center}
+.signup-note{flex:1 0 100%;font-size:.8125rem;color:var(--ink-3);margin-top:2px}
+.signup-note.is-warn{color:#B45309;font-weight:500}
+.signup input{flex:1;min-width:0;height:48px;padding:0 18px;border-radius:var(--r-pill);border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:1rem}
+.signup input::placeholder{color:var(--ink-3)}
+.signup input:focus-visible{outline-offset:2px}
+
+/* ---- review aids (not part of the design; remove before shipping) ----- */
+.review{position:fixed;left:12px;bottom:12px;z-index:60;max-width:min(340px,calc(100vw - 24px));font-size:.8125rem;line-height:1.45;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.review summary{cursor:pointer;padding:8px 14px;list-style:none;font-weight:500}
+.review summary::-webkit-details-marker{display:none}
+.review details[open] summary{border-bottom:1px solid var(--line)}
+.review p,.review label{display:block;padding:10px 14px 0}
+.review label{padding-bottom:12px;display:flex;gap:8px;align-items:center;cursor:pointer}
+.origin{display:none;width:fit-content;font-size:.6875rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line);border-radius:var(--r-pill);color:var(--ink-3);margin-bottom:16px}
+.origin[data-src="live"]{border-color:var(--brand);color:var(--brand)}
+body:has(#origin-toggle:checked) .origin{display:block}
+
+/* ---- motion ----------------------------------------------------------- */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+html.rv-on .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+html.rv-on .rv.in{opacity:1;transform:none}
+html.static .rv{opacity:1!important;transform:none!important;transition:none!important}
+@media print{html.rv-on .rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html.rv-on .rv{opacity:1;transform:none}
+  .hero-poster{animation:none}
+}
+
+/* ================= v4 additions ================= */
+.rail-ctl{gap:16px}
+.ticks{display:flex;gap:6px;flex:1;justify-content:center;flex-wrap:wrap}
+.tick{width:22px;height:22px;padding:0;border:0;background:none;position:relative}
+.tick::before{content:"";position:absolute;left:3px;right:3px;top:50%;height:3px;margin-top:-1.5px;border-radius:2px;background:var(--line);transition:background-color .25s,left .25s,right .25s}
+.tick[aria-current="true"]::before{background:var(--ink);left:0;right:0}
+.tick:hover::before{background:var(--ink-3)}
+@media (max-width:640px){.ticks{display:none}}
+.skip{z-index:200}
+@media (max-width:640px){
+  .mcard{height:clamp(600px,168vw,660px)}
+  .mcard--photo .slide{scale:var(--ss-m,var(--ss,1))}
+  .mcard .slide .vid{scale:calc(1 / var(--ss-m,var(--ss,1)))}
+  .mcard{--px:var(--media-position-x-m,var(--media-position-x,50%));--py:var(--media-position-y-m,var(--media-position-y,50%));--ps:var(--media-scale-m,var(--media-scale,1))}
+  .mcard--product .mcard-art{background-size:contain;background-color:var(--cbg);background-position:50% 55%}
+  /* video follows the same framing as the still on phones: product art stays whole (no side crop), and the TARRL pair keeps both robots */
+  .mcard--product .vid{object-fit:contain;object-position:50% 55%}
+  .mcard--photo[style*="--media-fit"] .vid{object-fit:contain;object-position:50% var(--py,60%)}
+}
+
+/* ================= v8: cinematic editorial redesign ================= */
+/* header: fixed, transparent over the hero, solid after scroll */
+.site-head.is-top{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff}
+.site-head.is-top .brand small{color:rgba(255,255,255,.72)}
+.site-head.is-top .nav a:hover{background:rgba(255,255,255,.14)}
+.site-head.is-top .icon-btn{border-color:rgba(255,255,255,.34)}
+.site-head.is-top .icon-btn:hover{border-color:#fff}
+.site-head.is-top .pill--glass{border-color:rgba(255,255,255,.5);color:#fff}
+.site-head.is-top .pill--glass:hover{background:#fff;color:#0D0F11;border-color:#fff}
+.nav a[aria-current="true"]{background:var(--soft)}
+.pill--glass.apply{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill--glass.apply:hover{opacity:.86;background:var(--ink)}
+.site-head.is-top .pill--glass.apply{background:#fff;color:#0D0F11;border-color:#fff}
+.site-head.is-top .pill--glass.apply:hover{background:#E9EBED}
+:focus-visible{outline-color:var(--ink)}
+.site-head.is-top :focus-visible,.hero :focus-visible,.night :focus-visible,.podcast :focus-visible{outline-color:#fff}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0B0C0E;color:#fff;display:flex;align-items:flex-end;
+  min-height:clamp(700px,100svh,1040px);padding:calc(var(--head-h) + 48px) 0 clamp(28px,4.5vw,64px)}
+.hero-media{position:absolute;inset:0;z-index:-1}
+.hero-poster,.hero-video{position:absolute;top:0;bottom:0;right:0;left:26%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero-poster{background:var(--img-hero) 14% 40%/cover no-repeat;transform-origin:70% 50%;animation:kenburns 24s ease-out both}
+@keyframes kenburns{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero-video{width:74%;height:100%;object-fit:cover;object-position:14% 40%;opacity:0;transition:opacity 1.2s var(--ease)}
+.hero-video.is-ready{opacity:1}
+.hero-scrim{position:absolute;inset:0;background:
+  linear-gradient(0deg,rgba(6,7,8,.84) 0%,rgba(6,7,8,0) 44%),
+  linear-gradient(180deg,rgba(6,7,8,.55) 0%,rgba(6,7,8,0) 20%)}
+.hero-in{width:100%}
+.hero h1{font-size:clamp(2.625rem,6vw,6.5rem);line-height:1;letter-spacing:-.04em;color:#fff;max-width:11.5em}
+.hero h1 .ln{display:block}
+.hero-row{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:28px clamp(32px,6vw,96px);align-items:end;margin-top:clamp(24px,3.2vw,48px)}
+.hero-tag{font-size:clamp(1.25rem,2vw,1.75rem);line-height:1.2;letter-spacing:-.02em;color:#fff}
+.hero-lede{margin-top:12px;font-size:clamp(1rem,1.25vw,1.125rem);line-height:1.55;color:rgba(255,255,255,.84);max-width:56ch}
+.hero .btn-row{margin-top:24px}
+.hero-live{justify-self:end;width:min(100%,520px)}
+.hero-live-h{font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.28);margin-bottom:14px}
+.hero-live ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hero-live a{display:flex;flex-direction:column;gap:8px;font-size:.8125rem;line-height:1.25;color:rgba(255,255,255,.92)}
+.hl-img{display:block;aspect-ratio:4/3;border-radius:12px;background:#D9DADC var(--img) var(--pos,center)/cover no-repeat;transition:transform .5s var(--ease),box-shadow .3s}
+.hero-live a:hover .hl-img{transform:translateY(-3px)}
+.hero-cap{position:absolute;right:max(var(--pad),env(safe-area-inset-right,0px));top:calc(var(--head-h) + 20px);z-index:2;font-size:.8125rem;color:rgba(255,255,255,.85);padding:6px 12px;border-radius:var(--r-pill);background:rgba(0,0,0,.38);backdrop-filter:blur(8px);pointer-events:none}
+.hero-in>h1,.hero-copy>*,.hero-live{animation:rise .9s var(--ease) both}
+.hero-tag{animation-delay:.1s!important}.hero-lede{animation-delay:.2s!important}.hero .btn-row{animation-delay:.3s!important}.hero-live{animation-delay:.4s!important}
+@media (max-width:899px){
+  .hero{display:block;min-height:0;padding:calc(var(--head-h) + clamp(240px,66vw,480px) + 12px) 0 40px}
+  .hero-media{bottom:auto;height:calc(var(--head-h) + clamp(240px,66vw,480px))}
+  .hero-poster,.hero-video{left:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+  .hero-poster{background-position:38% 40%;animation:none}
+  .hero-video{width:100%;object-position:38% 40%}
+  .hero-scrim{background:linear-gradient(180deg,rgba(6,7,8,.6) 0%,rgba(6,7,8,0) 26%)}
+  .hero-row{grid-template-columns:minmax(0,1fr)}
+  .hero-live{display:none}
+  .hero-cap{top:auto;bottom:auto;right:auto;left:var(--pad);position:absolute;top:calc(var(--head-h) + clamp(240px,66vw,480px) - 40px)}
+  .hero .btn-row .pill{flex:1 1 auto}
+}
+
+/* shared section header */
+.sec-sub{max-width:58ch}
+.why-head{display:grid;gap:18px clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr);align-items:end;margin-bottom:clamp(36px,5vw,72px)}
+@media (min-width:900px){.why-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.why-head h2,.sec-head h2,.car-head h2,.faq-side h2{font-size:clamp(2.125rem,4.4vw,4.25rem);line-height:1.03;letter-spacing:-.035em}
+.why-head .sec-sub{margin-top:0}
+
+/* why choose: featured benefit + five editorial rows */
+.why-grid{display:grid;gap:clamp(40px,5vw,72px) clamp(40px,6vw,104px);grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:900px){.why-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media (min-width:900px) and (min-height:900px){.why-feat{position:sticky;top:calc(var(--head-h) + 24px)}}
+.proof{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--r-card);overflow:hidden;background:var(--soft)}
+.proof .m{display:block;position:relative;overflow:hidden;background:var(--soft);aspect-ratio:16/9}
+.proof .m1{grid-column:1/3;aspect-ratio:1168/670}
+.proof .m::before{content:"";position:absolute;inset:0;background:var(--img) center top/cover no-repeat;transition:transform .9s var(--ease)}
+.proof .m::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(14,15,17,.07);pointer-events:none}
+.why-feat:hover .proof .m::before{transform:scale(1.02)}
+.why-cap{margin-top:12px;font-size:.8125rem;color:var(--ink-3)}
+.why-feat h3{margin-top:clamp(20px,2.6vw,36px);font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.04;letter-spacing:-.035em;font-weight:400}
+.why-feat-p{margin-top:16px;font-size:clamp(1.0625rem,1.35vw,1.25rem);line-height:1.55;color:var(--ink-2);max-width:54ch}
+.why-feat-p strong,.why-r p strong{font-weight:500;color:var(--ink)}
+.why-rows{border-top:1px solid var(--ink)}
+.why-r{display:grid;grid-template-columns:minmax(0,1fr) clamp(136px,13vw,196px);gap:20px clamp(20px,2.4vw,32px);align-items:start;padding:clamp(22px,2.4vw,32px) 0;border-bottom:1px solid var(--line)}
+.why-r h3{font-size:clamp(1.25rem,1.8vw,1.625rem);letter-spacing:-.022em;line-height:1.15;margin-bottom:8px}
+.why-r p{color:var(--ink-2);font-size:1rem;line-height:1.55}
+.why-th{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:14px;background:var(--soft) var(--img,none) var(--pos,center)/cover no-repeat;transition:transform .5s var(--ease)}
+.why-th::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(14,15,17,.08)}
+.why-r:hover .why-th{transform:scale(1.03)}
+@media (max-width:640px){.why-r{grid-template-columns:minmax(0,1fr) 124px;gap:16px}}
+@media (max-width:480px){.why-r{grid-template-columns:minmax(0,1fr);gap:14px}.why-th{order:-1;width:min(100%,260px)}}
+
+/* why it matters: low-key real astrophotograph, two-tone statement */
+.night{position:relative;isolation:isolate;overflow:hidden;background:var(--night);color:var(--on-night);padding-block:clamp(96px,14vw,200px)}
+.matters::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img-milky) 50% 36%/cover no-repeat}
+.matters::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,8,9,.82),rgba(7,8,9,.2) 70%),linear-gradient(180deg,rgba(7,8,9,.35),rgba(7,8,9,.6))}
+.night .eyebrow{color:var(--on-night-2)}
+.matters .wrap{display:grid;gap:clamp(28px,4vw,56px) clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr)}
+@media (min-width:1000px){.matters .wrap{grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end}.matters .eyebrow{grid-column:1/-1;margin:0}}
+.statement-big{font-size:clamp(2.75rem,7.6vw,7.25rem);line-height:1;letter-spacing:-.045em;font-weight:400;color:#fff}
+.statement-big span:first-child{color:rgba(255,255,255,.52)}
+.statement-big span{display:block}
+.statement-p{max-width:40ch;color:rgba(255,255,255,.84);font-size:clamp(1.0625rem,1.4vw,1.25rem);line-height:1.55;padding-bottom:.5em}
+
+/* progression: four ascending steps, the exit stage inverted */
+.steps{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);align-items:end}
+@media (min-width:640px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.step{position:relative;display:flex;flex-direction:column;gap:10px;padding:clamp(22px,2vw,30px);border-radius:var(--r-card);background:var(--soft);min-height:300px}
+.step-k{font-size:.8125rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
+.step-n{font-size:clamp(4rem,7.4vw,7.5rem);line-height:.9;letter-spacing:-.06em;margin:auto 0 8px;color:var(--ink);opacity:.9}
+.step h3{font-size:clamp(1.375rem,1.9vw,1.75rem);letter-spacing:-.025em;line-height:1.12}
+.step p{color:var(--ink-2);font-size:1rem;line-height:1.5}
+.step-meta{margin-top:6px;padding-top:12px;border-top:1px solid var(--line);font-size:.875rem!important;color:var(--ink-3)!important}
+@media (min-width:1000px){
+  .step--1{min-height:360px}.step--2{min-height:430px;background:color-mix(in srgb,var(--soft) 80%,var(--ink) 7%)}
+  .step--3{min-height:500px;background:color-mix(in srgb,var(--soft) 62%,var(--ink) 14%)}.step--4{min-height:570px}
+}
+.step--4{background:var(--ink);color:var(--bg)}
+.step--4 .step-k,.step--4 p,.step--4 .step-meta{color:color-mix(in srgb,var(--bg) 72%,transparent)!important}
+.step--4 .step-n,.step--4 h3{color:var(--bg)}
+.step--4 .step-meta{border-top-color:color-mix(in srgb,var(--bg) 24%,transparent)}
+.fine{margin-top:24px;font-size:.875rem;color:var(--ink-3);max-width:84ch}
+.facts{margin:clamp(40px,5vw,72px) 0 0;display:grid;gap:28px 24px;border-top:1px solid var(--ink);padding-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.facts dt{font-size:clamp(2.25rem,4vw,3.75rem);line-height:1;letter-spacing:-.04em}
+.facts dd{margin:10px 0 0;color:var(--ink-2);font-size:.9375rem;max-width:28ch}
+
+/* careers */
+.car-head{display:grid;gap:36px clamp(40px,6vw,96px);grid-template-columns:minmax(0,1fr);margin-bottom:clamp(36px,5vw,72px)}
+@media (min-width:900px){.car-head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}}
+.car-39{display:flex;flex-direction:column;gap:12px;color:var(--ink-2);font-size:1.0625rem;line-height:1.55;max-width:50ch}
+.car-big{font-size:clamp(6.5rem,15vw,13rem);line-height:.8;letter-spacing:-.07em;color:var(--brand);margin-bottom:8px}
+.car-39 h3{font-size:clamp(1.5rem,2.4vw,2.125rem);letter-spacing:-.03em;line-height:1.1;color:var(--ink)}
+.ctabs{grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.ctabs{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,104px)}.ctab-list{position:sticky;top:calc(var(--head-h) + 24px)}}
+.ctab{padding:15px 0 15px 18px;position:relative;border-top:1px solid var(--line)}
+.ctab::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ink);transform:scaleY(0);transform-origin:top;transition:transform .35s var(--ease)}
+.ctab[aria-selected="true"]::before{transform:scaleY(1)}
+.ctab-t{font-size:clamp(1.125rem,1.5vw,1.375rem)}
+.cpanel-sub{font-size:clamp(1.375rem,2.4vw,2.125rem);line-height:1.2;letter-spacing:-.025em;color:var(--ink);margin-bottom:clamp(20px,2.4vw,32px);max-width:28ch}
+.roles li{padding:15px 0;font-size:1.0625rem}
+.roles li:nth-last-child(-n+1){border-bottom:1px solid var(--line)}
+@media (min-width:640px){.roles li:nth-last-child(-n+2):nth-child(odd),.roles li:last-child{border-bottom:1px solid var(--line)}}
+@media (max-width:899px){.ctab::before{display:none}.ctab,.ctab:last-child{padding:10px 18px}}
+
+/* learning experience: typographic format panel + three rows */
+.learn{display:grid;gap:clamp(24px,4vw,64px);grid-template-columns:minmax(0,1fr);align-items:stretch}
+@media (min-width:900px){.learn{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.learn-feat{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-height:clamp(420px,44vw,640px);padding:clamp(24px,3.4vw,52px);border-radius:var(--r-panel);background:var(--night);color:var(--on-night)}
+.learn-fmt{display:flex;flex-direction:column}
+.learn-fmt li{font-size:clamp(3rem,8vw,7.5rem);line-height:1;letter-spacing:-.05em;color:rgba(255,255,255,.2);padding-bottom:.04em;border-bottom:1px solid rgba(255,255,255,.12);transition:color .4s}
+.learn-fmt li:first-child{color:#fff}
+.learn-feat:hover .learn-fmt li{color:#fff}
+.learn-feat h3{font-size:clamp(1.5rem,2.4vw,2.25rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:10px;color:#fff}
+.learn-feat p{color:var(--on-night-2);max-width:40ch;font-size:1.0625rem;line-height:1.5}
+.learn-feat .more{color:#fff;margin-top:18px}
+.learn-list{border-top:1px solid var(--ink)}
+.learn-list li{border-bottom:1px solid var(--line)}
+.learn-list a{display:block;padding:clamp(24px,3vw,40px) 0;transition:padding-left .3s var(--ease)}
+.learn-list a:hover{padding-left:12px}
+.learn-list h3{font-size:clamp(1.375rem,2.2vw,2rem);letter-spacing:-.025em;line-height:1.12;margin-bottom:10px}
+.learn-list p{color:var(--ink-2);font-size:1.0625rem;line-height:1.55;max-width:46ch}
+.learn-list .more{margin-top:14px}
+.learn-proof{display:grid;gap:clamp(20px,2.4vw,32px);margin-top:clamp(40px,5vw,72px);grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.learn-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.lp--doc{grid-column:1/3}}
+@media (min-width:900px){.learn-proof{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}.lp--doc{grid-column:1/3}}
+.lp{margin:0}
+.lp-pair{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media (max-width:639px){.lp-pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lp-img{display:block;position:relative;overflow:hidden;border-radius:16px}
+.lp-img::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(14,15,17,.08);pointer-events:none}
+.lp-pic{display:block;background:var(--soft) var(--img) center/cover no-repeat;transition:transform .8s var(--ease)}
+.lp-img:hover .lp-pic{transform:scale(1.03)}
+.lp--doc .lp-pic{aspect-ratio:756/432}
+.lp--vid .lp-pic{aspect-ratio:334/187}
+.lp--pod .lp-pic{aspect-ratio:1/1;background:#fff var(--img) center/auto 100% no-repeat}
+@media (max-width:639px){.lp--pod .lp-pic{aspect-ratio:16/9}}
+@media (min-width:900px){.lp--pod .lp-pic{aspect-ratio:290/337}}
+.lp figcaption{margin-top:12px;font-size:.875rem;line-height:1.45;color:var(--ink-2);max-width:46ch}
+.lp figcaption b{display:block;font-weight:500;color:var(--ink);margin-bottom:2px}
+
+/* ecosystem */
+.eco{display:grid;gap:clamp(40px,6vw,96px);grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.eco{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+@media (min-width:960px) and (min-height:860px){.eco-intro{position:sticky;top:calc(var(--head-h) + 24px)}}
+.eco-intro h2{font-size:clamp(2.125rem,4.4vw,4.25rem);line-height:1.03;letter-spacing:-.035em}
+.eco-lede{margin-top:20px;max-width:38ch;font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.5;color:var(--ink)}
+.eco-pts{margin-top:clamp(24px,3vw,36px);border-top:1px solid var(--ink)}
+.eco-pts>div{padding:14px 0;border-bottom:1px solid var(--line)}
+.eco-pts dt{font-weight:500;font-size:1rem;letter-spacing:-.01em}
+.eco-pts dd{margin:4px 0 0;color:var(--ink-2);font-size:.9375rem;line-height:1.5;max-width:44ch}
+.eco-intro .more{margin-top:26px}
+.eco-count{font-size:.875rem;color:var(--ink-3);max-width:52ch}
+.eco-g{margin-top:clamp(24px,3vw,40px)}
+.eco-g h3{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:10px;border-bottom:1px solid var(--ink);font-size:.8125rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;line-height:1.3}
+.eco-g h3 small{font-size:.8125rem;color:var(--ink-3);font-weight:400}
+.eco-l{list-style:none;margin:0;padding:0}
+.eco-l li{border-bottom:1px solid var(--line)}
+.eco-r{display:grid;grid-template-columns:2.25rem minmax(0,1fr) auto;grid-template-areas:"no name host" "no d host";column-gap:12px;row-gap:2px;align-items:baseline;padding:16px 0;transition:padding-left .3s var(--ease)}
+.eco-r:hover{padding-left:8px}
+.eco-no{grid-area:no;font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.eco-name{grid-area:name;font-weight:500;font-size:clamp(1.1875rem,1.6vw,1.4375rem);letter-spacing:-.02em;line-height:1.2;transition:color .25s}
+.eco-d{grid-area:d;color:var(--ink-2);font-size:.9375rem;line-height:1.5;max-width:58ch}
+.eco-h{grid-area:host;align-self:center;display:inline-flex;align-items:center;gap:2px;font-size:.8125rem;color:var(--brand);white-space:nowrap}
+.eco-r:hover .eco-name,.eco-r:focus-visible .eco-name{color:var(--brand)}
+@media (max-width:640px){.eco-r{grid-template-columns:2rem minmax(0,1fr);grid-template-areas:"no name" "no d" "no host";row-gap:4px}.eco-h{align-self:start;margin-top:4px;white-space:normal;overflow-wrap:anywhere}}
+
+/* testimonial and podcast */
+.quote-panel{background:var(--soft)}
+.quote-txt h2{font-size:clamp(2rem,3.6vw,3.25rem);letter-spacing:-.035em;line-height:1.05}
+.podcast{display:grid;gap:0;grid-template-columns:minmax(0,1fr);border-radius:var(--r-panel);overflow:hidden;background:var(--night);color:var(--on-night)}
+@media (min-width:860px){.podcast{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.podcast{box-shadow:inset 0 0 0 1px var(--line)}
+.podcast-art{min-height:clamp(260px,32vw,440px);background:#fff var(--img-ctd_card) center/auto 74% no-repeat}
+.podcast-body{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:clamp(28px,4vw,64px)}
+.podcast-body h2{font-size:clamp(2rem,3.8vw,3.5rem);letter-spacing:-.035em;line-height:1.04;color:#fff}
+.podcast-body p:not(.eyebrow){color:var(--on-night-2);line-height:1.55;max-width:44ch;font-size:1.0625rem}
+.podcast-body .eyebrow{color:var(--on-night-2);margin-bottom:0}
+
+/* FAQ and close */
+.faq-side h2{font-size:clamp(3rem,6vw,5.5rem)}
+.faq summary{font-size:clamp(1.25rem,1.9vw,1.75rem);padding-block:28px}
+.close{padding-block:clamp(80px,11vw,168px)}
+.close-in{display:grid;gap:32px clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr);align-items:end}
+@media (min-width:1000px){.close-in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.close h2{font-size:clamp(2.75rem,7vw,6.5rem);line-height:.98;letter-spacing:-.045em;max-width:11em}
+.close-side p{margin-top:0}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding-block:clamp(48px,6vw,88px) 28px}
+.foot-top{display:grid;gap:28px clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr);padding-bottom:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+@media (min-width:900px){.foot-top{grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:start}}
+.foot-name{font-size:clamp(1.75rem,3.2vw,3rem);letter-spacing:-.035em;line-height:1.05;margin-bottom:6px}
+.foot-by{color:var(--ink-3);margin-bottom:16px}
+.foot-desc{color:var(--ink-2);max-width:48ch;font-size:1.0625rem;line-height:1.55}
+.foot-news h3{font-size:clamp(1.25rem,1.8vw,1.5rem)}
+.foot-news p{color:var(--ink-2);margin-top:4px}
+.foot-cols{display:grid;gap:36px 28px;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:clamp(32px,4vw,56px)}
+.foot-projects{grid-column:1/-1}
+@media (min-width:640px){.foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1100px){.foot-cols{grid-template-columns:repeat(7,minmax(0,1fr))}.foot-projects{grid-column:span 3}}
+.foot h4{font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px}
+.foot-cols ul{display:flex;flex-direction:column;gap:10px}
+.foot-projects ul{display:block;columns:2;column-gap:28px}
+.foot-projects li{break-inside:avoid;margin-bottom:10px}
+.foot-cols a{font-size:.9375rem;color:var(--ink-2);transition:color .2s}
+.foot-cols a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.foot-end{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid var(--line)}
+.prosper{font-weight:500}
+.foot-end small{color:var(--ink-3);font-size:.875rem}
+
+/* motion: opacity and transform only */
+html.rv-on .rv{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease) var(--d,0ms),transform .6s var(--ease) var(--d,0ms)}
+html.rv-on .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero-poster{animation:none}.hero-in>h1,.hero-copy>*,.hero-live{animation:none!important}}
+@media (max-width:640px){
+  .podcast-art{min-height:200px;background-size:auto 70%}
+}
+
+/* ================= v10: per-image media composition ================= */
+/* every card reads --media-position-x/y, --media-scale (+ -m variants under 640px), --media-filter, --media-fit from build.py */
+.mcard--photo[style*="--media-fit"]{background:var(--cbg,#121316)}
+.mcard--photo[style*="--media-fit"] .mcard-art{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%,#000 74%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 30%,#000 74%,transparent 100%)}
+/* MoodChanger: three native-aspect product bands that fade into the card, instead of an upscaled portrait slice */
+.mcard--bands{background:#0B0D12}
+.mcard--bands .mcard-art{background:none}
+.mcard--bands .slide{inset:clamp(150px,27%,190px) 0 auto 0;height:clamp(250px,48%,330px);-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 80%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 80%,transparent)}
+.mcard--bands::after{background:linear-gradient(180deg,rgba(11,13,18,.7) 0%,rgba(11,13,18,.25) 26%,rgba(11,13,18,0) 44%,rgba(11,13,18,.2) 70%,rgba(11,13,18,.9) 100%)}
+/* hero: focal point and scale */
+.hero{--hero-x:14%;--hero-s:1.1;--hero-o:66% 34%}
+.hero-poster{background-position:var(--hero-x) 50%;scale:var(--hero-s);transform-origin:var(--hero-o)}
+.hero-video{object-position:var(--hero-x) 50%;scale:var(--hero-s);transform-origin:var(--hero-o)}
+@media (max-width:899px){
+  .hero{--hero-x:38%;--hero-s:1.3;--hero-o:50% 46%}
+  .hero-poster{background-position:var(--hero-x) 50%}
+  .hero-video{object-position:var(--hero-x) 50%}
+}
+/* hero v15-final: approved FloLabs meeting photograph (replaces stock poster + remote hero video) */
+.hero{--hero-l:39%;--hero-x:22%;--hero-y:0%}
+.hero-poster{background:#17130f;animation:none;scale:1;transform:none;left:var(--hero-l);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%);mask-image:linear-gradient(90deg,transparent 0,#000 14%)}
+.hero-poster picture,.hero-poster img{display:block;width:100%;height:100%}
+.hero-poster img{object-fit:cover;object-position:var(--hero-x) var(--hero-y)}
+.hero-scrim{background:linear-gradient(0deg,rgba(6,7,8,.78) 0%,rgba(6,7,8,0) 30%),linear-gradient(180deg,rgba(6,7,8,.5) 0%,rgba(6,7,8,0) 16%)}
+@media (max-width:1199px){
+  .hero{--hero-l:0%;--hero-x:50%;--hero-mh:min(46vw,520px);display:block;min-height:0;padding:calc(var(--head-h) + var(--hero-mh) + 16px) 0 40px}
+  .hero-media{bottom:auto;height:calc(var(--head-h) + var(--hero-mh))}
+  .hero-poster{top:var(--head-h);-webkit-mask-image:none;mask-image:none}
+  .hero-scrim{background:linear-gradient(0deg,rgba(11,12,14,.85) 0%,rgba(11,12,14,0) 18%)}
+  .hero-row{grid-template-columns:minmax(0,1fr)}
+  .hero-cap{top:auto;right:auto;bottom:22px;left:var(--pad)}
+  .hero .btn-row .pill{flex:1 1 auto}
+}
+@media (max-width:899px){
+  .hero{--hero-mh:66.667vw}
+  .hero-live{display:none}
+  .hero-cap{top:calc(var(--head-h) + var(--hero-mh) - 40px);bottom:auto}
+}
+
+/* ---- v10 layout tokens ---- */
+:root{--gutter:clamp(20px,2.4vw,32px);--col-gap:clamp(32px,6vw,96px);--block-gap:clamp(36px,5vw,72px);--card-pad:clamp(20px,2.4vw,32px);--h2:clamp(2.125rem,4.4vw,4.25rem);--measure:46ch;--lede:clamp(1.0625rem,1.5vw,1.375rem)}
+h1,h2,h3{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
+.sec-sub,.sec-head p{max-width:var(--measure)}
+.sec-head .pill{margin-bottom:.4em}
+.fine{font-size:.9375rem;line-height:1.55;color:var(--ink-2);max-width:72ch}
+
+/* progression: aligned stage titles, legible footnotes */
+.step-meta{line-height:1.5}
+
+/* why choose: larger, aligned thumbnails */
+.why-r{grid-template-columns:minmax(0,1fr) clamp(168px,17vw,252px);align-items:center}
+.why-th{background-size:var(--bs,cover)}
+@media (max-width:640px){.why-r{grid-template-columns:minmax(0,1fr) 128px}}
+@media (max-width:480px){.why-r{grid-template-columns:minmax(0,1fr)}}
+
+/* why it matters: visible astrophotograph, contrast kept on the type */
+.matters::before{filter:brightness(1.7) contrast(1.06) saturate(1.1)}
+.matters::after{background:linear-gradient(90deg,rgba(7,8,9,.78),rgba(7,8,9,.16) 66%),linear-gradient(180deg,rgba(7,8,9,.3),rgba(7,8,9,.62))}
+.statement-big span:first-child{color:rgba(255,255,255,.64)}
+.night{padding-block:clamp(88px,11vw,160px)}
+
+/* careers: top-aligned head, compact browser, one aligned role column */
+@media (min-width:900px){.car-head{align-items:start}.car-39{padding-top:0}.car-big{margin-top:0}}
+.ctab{flex-direction:row;align-items:baseline;justify-content:space-between;gap:16px;padding-block:14px}
+.ctab-t{text-wrap:balance}
+.ctab-n{flex:none;font-size:.8125rem;white-space:nowrap}
+.cpanel{padding-top:0}
+.roles{counter-reset:role;grid-template-columns:minmax(0,1fr)}
+.roles li{counter-increment:role;display:flex;align-items:baseline;gap:20px;padding:clamp(16px,1.6vw,22px) 0;font-size:clamp(1.0625rem,1.45vw,1.3125rem);letter-spacing:-.01em}
+.roles li::before{content:counter(role,decimal-leading-zero);flex:none;min-width:2ch;font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+@media (min-width:900px){.ctabs{align-items:start}}
+
+/* learning: rebalanced format panel, equal-height rows, matched proof media */
+.learn-feat{min-height:clamp(380px,38vw,560px);padding:clamp(24px,2.8vw,44px)}
+.learn-fmt li{font-size:clamp(2.75rem,6.6vw,6.25rem)}
+.learn-list{display:flex;flex-direction:column}
+.learn-list li{flex:1 1 0;display:flex}
+.learn-list a{flex:1;display:flex;flex-direction:column;justify-content:center}
+@media (min-width:900px){
+  .learn-proof{--lp-h:clamp(250px,25.5vw,372px);align-items:start}
+  .lp--doc .lp-pic{aspect-ratio:auto;height:var(--lp-h);background-position:0 0}
+  .lp--vid .lp-pair{grid-template-rows:1fr 1fr;height:var(--lp-h);gap:12px}
+  .lp--vid .lp-pic{aspect-ratio:auto;height:100%}
+  .lp--vid .lp-img{height:100%}
+  .lp--pod .lp-pic{aspect-ratio:auto;height:var(--lp-h)}
+  .lp figcaption{min-height:3.2em}
+}
+
+/* ecosystem: figure anchors the intro; group index relates it to the directory */
+.eco-intro{align-self:start}
+.eco-fig{display:flex;align-items:flex-end;gap:clamp(14px,2vw,24px);margin-top:clamp(20px,2.4vw,32px)}
+.eco-big{font-size:clamp(5.5rem,10vw,9rem);line-height:.78;letter-spacing:-.07em;color:var(--brand)}
+.eco-cap{font-size:1.0625rem;line-height:1.3;color:var(--ink-2);padding-bottom:.2em}
+.eco-lede{margin-top:clamp(20px,2.4vw,32px)}
+.eco-idx{margin:18px 0 6px}
+.eco-idx ul{display:flex;flex-wrap:wrap;gap:8px}
+.eco-idx a{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:var(--r-pill);border:1px solid var(--line);font-size:.8125rem;line-height:1.2;color:var(--ink-2);transition:border-color .25s,color .25s}
+.eco-idx a:hover,.eco-idx a:focus-visible{border-color:var(--ink);color:var(--ink)}
+.eco-idx small{font-size:.75rem;color:var(--ink-3)}
+.eco-g{margin-top:clamp(36px,4.4vw,64px);scroll-margin-top:calc(var(--head-h) + 24px)}
+.eco-r{padding-block:clamp(16px,1.5vw,22px)}
+.eco-h{max-width:26ch;text-align:right;white-space:normal;overflow-wrap:anywhere}
+@media (max-width:640px){.eco-h{text-align:left;max-width:none}}
+
+/* v10 mobile refinements */
+@media (max-width:899px){
+  .ctab-list{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:28px}
+}
+@media (max-width:480px){
+  .why-th{width:100%}
+  .why-r{gap:16px}
+}
+@media (max-width:639px){
+  .lp--doc .lp-img{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .lp--doc .lp-pic{width:max(100%,640px)}
+}
+@media (min-width:1100px){.foot h4{min-height:2.45em;line-height:1.2}.foot-projects ul{columns:3}}
+.podcast-art{background-size:auto 82%}
+
+/* ======================= v11: targeted media, alignment and composition fixes ======================= */
+/* MoodChanger: each slide is framed in a band whose aspect ratio is set per image (--sr), so a wide source is never cover-zoomed into a tall box */
+.mcard--bands .slide{inset:var(--st,clamp(165px,28%,200px)) 0 auto 0;height:auto;aspect-ratio:var(--sr,1.4);-webkit-mask-image:linear-gradient(180deg,transparent,#000 17%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent,#000 17%,#000 82%,transparent)}
+@media (max-width:560px){.mcard--bands{--st:clamp(206px,32%,232px)}}
+
+/* Learning: the three Playbook cards as one component. Rows (icon / heading / body) come from a shared subgrid, so every card lines up without manual line breaks or min-heights */
+.pb-cards{--pb-gap:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto 1fr;column-gap:var(--pb-gap);row-gap:0}
+.pb-card{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start;padding:clamp(18px,1.7vw,24px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 4%,var(--bg)),color-mix(in srgb,var(--brand) 10%,var(--bg)));box-shadow:0 1px 2px rgba(14,15,17,.05)}
+.pb-ico{display:grid;place-items:center;width:44px;height:44px;margin-bottom:18px;border-radius:12px;color:var(--brand);background:color-mix(in srgb,var(--brand) 14%,var(--bg))}
+.pb-card h4{font-size:clamp(1rem,1.25vw,1.1875rem);font-weight:500;line-height:1.25;letter-spacing:-.012em;margin-bottom:10px;text-wrap:balance;hyphens:none}
+.pb-card p{font-size:.9375rem;line-height:1.55;color:var(--ink-2);text-wrap:pretty}
+.lp figcaption a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;transition:text-decoration-color .2s}
+.lp figcaption a:hover{text-decoration-color:currentColor}
+@media (max-width:759px){
+  .pb-cards{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:10px}
+  .pb-card{grid-row:auto;grid-template-rows:none;display:block}
+  .pb-ico{margin-bottom:14px}
+  .lp--doc .lp-img{overflow:visible}
+}
+@media (min-width:900px){
+  .learn-proof{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .lp--doc{grid-column:1/-1}
+  .lp--vid .lp-pic,.lp--pod .lp-pic{height:auto;aspect-ratio:16/9}
+  .lp figcaption{min-height:0}
+}
+.lp--vid .lp-pic{background-position:50% 40%}
+
+/* ================= v15: animated case-study media (13 supplied GIFs, delivered as MP4) =================
+   The clips are 9:16. Cards are 0.43 to 0.65 wide-to-tall, so a clip is cropped on one axis only; the focal point per card
+   comes from --media-position-x/y (+ -m under 640px), the same variables the stills used. */
+@media (max-width:640px){
+  /* MoodChanger for Pets stays whole on phones (no side crop). Its soft top and bottom edges fade into the card colour. */
+  .mcard--product .vid{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+}
+/* TARRL: the two robots' heads sit at the very top of the clip, so the media box starts below the text block and fades into the card colour */
+.mcard--inset .mcard-art{inset:var(--inset,27%) 0 0 0;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 var(--fade,14%));mask-image:linear-gradient(180deg,transparent 0,#000 var(--fade,14%))}
+
+
+/* ===== BCU refinements v2: project filter, playback control, focus, hidden cards ===== */
+.mcard[hidden],.tick[hidden]{display:none}
+.rail{transition:opacity .14s var(--ease)}
+.rail.is-switching{opacity:0}
+.rail-filter-wrap{margin-top:clamp(16px,2vw,24px)}
+.rail-filter{display:flex;flex-wrap:wrap;gap:8px}
+.rf-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:7px 14px;border-radius:var(--r-pill);border:1px solid var(--line);background:transparent;color:var(--ink-2);font:inherit;font-size:.8125rem;line-height:1.2;white-space:nowrap;cursor:pointer;transition:border-color .25s,color .25s,background-color .25s}
+.rf-chip small{font-size:.75rem;color:var(--ink-3)}
+.rf-chip:hover{border-color:var(--ink);color:var(--ink)}
+.rf-chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rf-chip[aria-pressed="true"] small{color:inherit;opacity:.74}
+@media (pointer:coarse){.rf-chip{min-height:44px;padding:10px 16px}}
+@media (max-width:760px){.rail-filter{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--pad) * -1);padding:2px var(--pad)}.rail-filter::-webkit-scrollbar{display:none}}
+.rail.is-paused .mcard .vid{opacity:0}
+.rail-pause .i-play{display:none}
+.rail-pause[data-state="paused"] .i-pause{display:none}
+.rail-pause[data-state="paused"] .i-play{display:block}
+.mcard--photo::after{background:linear-gradient(180deg,rgba(0,0,0,.76) 0%,rgba(0,0,0,var(--scrim-t1,.52)) 24%,rgba(0,0,0,var(--scrim-tm,.294)) 38%,rgba(0,0,0,var(--scrim-t2,.1)) 50%,rgba(0,0,0,var(--scrim-b,.8)) 100%)}
+.mcard :focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px rgba(16,18,20,.9)}
+@media (pointer:coarse){.mcard .pill{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.rail{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- ============ header ============ -->
+<header class="site-head is-top" id="top">
+  <div class="head-in">
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <a class="brand" href="#top"><span>Innovation Bootcamp University</span><small>FloLabs Innovations Group</small></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#careers">Internships</a>
+      <a href="https://www.bootcampuniversity.org/resources" target="_blank" rel="noopener">Resources</a>
+      <a href="https://www.bootcampuniversity.org/company" target="_blank" rel="noopener">About</a>
+    </nav>
+    <div class="head-end">
+      <button class="icon-btn" id="theme-btn" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <a class="pill pill--glass apply" href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Apply Now</a>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile navigation">
+    <a href="#projects">Projects</a>
+    <a href="#careers">Internships</a>
+    <a href="https://www.bootcampuniversity.org/resources" target="_blank" rel="noopener">Resources</a>
+    <a href="https://www.bootcampuniversity.org/company" target="_blank" rel="noopener">About</a>
+  </nav>
+  <a class="pill pill--solid menu-cta" href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Apply Now</a>
+</div>
+
+<main id="main">
+
+<!-- ============ 1. hero ============ -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero-media">
+    <div class="hero-poster">
+      <picture>
+        <source type="image/webp" srcset="media/hero/meeting-768.webp 768w, media/hero/meeting-1152.webp 1152w, media/hero/meeting-1536.webp 1536w" sizes="(max-width:1199px) 100vw, 61vw">
+        <img src="media/hero/meeting-1536.jpg" width="1536" height="1024" alt="A person at a home desk on a group video call, with a dozen participants on the monitor in front of them" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <p class="hero-cap">Global community of learners</p>
+  </div>
+  <div class="wrap hero-in">
+    <h1 id="hero-h"><span class="ln">Learn First.</span> <span class="ln">Grow Into Earning</span> <span class="ln">Opportunities.</span></h1>
+    <div class="hero-row">
+      <div class="hero-copy">
+        <p class="hero-tag">Graduate as a Working Professional.</p>
+        <p class="hero-lede">Innovation Bootcamp University connects structured education directly to real internships across AI, software, robotics, business, and more. You start as a student. You finish with a resume that proves it.</p>
+        <div class="btn-row">
+          <a class="pill pill--light pill--lg" href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Pre-Register</a>
+          <a class="pill pill--ghost pill--lg" href="#careers">Explore Internships</a>
+        </div>
+      </div>
+      <aside class="hero-live" aria-label="Projects you can join">
+        <p class="hero-live-h">Projects you can join</p>
+        <ul>
+          <li><a href="#cs-1" aria-label="MoodChanger, project 1"><span class="hl-img" style="--img:var(--img-mcb_eeg);--pos:50% 22%"></span><span>MoodChanger</span></a></li>
+          <li><a href="#cs-2" aria-label="CAIPO, project 2"><span class="hl-img" style="--img:var(--img-caipo_a)"></span><span>CAIPO</span></a></li>
+          <li><a href="#cs-3" aria-label="FloStudios, project 3"><span class="hl-img" style="--img:var(--img-fs_card)"></span><span>FloStudios</span></a></li>
+          <li><a href="#cs-4" aria-label="Humanoid Robots, project 4"><span class="hl-img" style="--img:var(--img-robot_card)"></span><span>Humanoid Robots</span></a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. case studies ============ -->
+<section class="sec sec--rail" id="projects" aria-labelledby="cs-h">
+  <div class="wrap">
+    <p class="eyebrow">Case studies</p>
+    <h2 id="cs-h">You'll be part of...</h2>
+  </div>
+  <div class="wrap rail-filter-wrap" id="rail-filter" hidden><div class="rail-filter" role="group" aria-label="Filter projects by category"><button type="button" class="rf-chip" data-cat="all" aria-pressed="true">All Projects <small>17</small></button><button type="button" class="rf-chip" data-cat="ai" aria-pressed="false">AI &amp; Software <small>6</small></button><button type="button" class="rf-chip" data-cat="robotics" aria-pressed="false">Robotics <small>2</small></button><button type="button" class="rf-chip" data-cat="space" aria-pressed="false">Space <small>2</small></button><button type="button" class="rf-chip" data-cat="research" aria-pressed="false">Research &amp; Institutes <small>3</small></button><button type="button" class="rf-chip" data-cat="design" aria-pressed="false">Design &amp; Creative <small>2</small></button><button type="button" class="rf-chip" data-cat="hubs" aria-pressed="false">Group &amp; Global Hubs <small>2</small></button></div><p class="sr" id="rf-status" role="status" aria-live="polite"></p></div>
+  <div class="rail" id="rail" role="group" aria-roledescription="carousel" aria-label="Case studies, 17 projects" tabindex="0">
+    <!--bcu:cards--><article class="mcard mcard--photo mcard--inset" style="--c:#F5C518;--img:var(--img-cs_moodchanger);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:45%;--media-position-y-m:0%;--inset:22%;--fade:8%;--scrim-tm:.474" id="cs-1" data-cat="ai" aria-roledescription="slide" aria-label="1 of 17: MoodChanger"><div class="mcard-art" role="img" aria-label="A woman wearing a black MoodChanger EEG headband, smiling and looking down at a device in her hands"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/moodchanger.mp4" data-poster="media/case-studies/posters/moodchanger.webp"></video></div><div class="mcard-top"><p class="mcard-cat">AI Wellbeing Platform</p><h3>MoodChanger</h3><p>AI platform for emotional well-being that analyzes user input and provides personalized advice to improve mood and reduce stress.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>MoodChanger</li><li>Design</li><li>Internet of Things</li><li>Neuroscience</li></ul><a class="pill pill--solid" href="https://www.moodchanger.ai/" target="_blank" rel="noopener" aria-label="Learn more about MoodChanger (opens moodchanger.ai)">Learn more<span class="sr"> about MoodChanger</span></a></div></article><article class="mcard mcard--photo" style="--c:#8B5CF6;--img:var(--img-cs_caipo);--media-position-x:45%;--media-position-y:50%;--media-position-x-m:45%;--media-position-y-m:50%" id="cs-2" data-cat="ai" aria-roledescription="slide" aria-label="2 of 17: CAIPO"><div class="mcard-art" role="img" aria-label="A black capsule-shaped CAIPO pendant on a chain, worn on a black t-shirt; a hand lifts it"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/caipo.mp4" data-poster="media/case-studies/posters/caipo.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Wearable AI</p><h3>CAIPO</h3><p>Wearable AI assistant that records and analyzes audio and video to generate summaries, insights, and boost productivity.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Front-end</li><li>Back-end</li><li>Design</li><li>Internet of Things</li><li>Multi-modal perception</li></ul><a class="pill pill--solid" href="https://www.caipo.ai/" target="_blank" rel="noopener" aria-label="Learn more about CAIPO (opens caipo.ai)">Learn more<span class="sr"> about CAIPO</span></a></div></article><article class="mcard mcard--photo" style="--c:#D6246E;--img:var(--img-fs_card);--media-filter:brightness(1.3) contrast(1.06) saturate(1.05);--scrim-b:.86" id="cs-3" data-cat="design" aria-roledescription="slide" aria-label="3 of 17: FloStudios"><div class="mcard-art" role="img" aria-label="A space station drifting past a black hole accretion disc, from the FloStudios website"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/flostudios.mp4" data-poster="media/img/fs_card.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Creative Hub</p><h3>FloStudios</h3><p>Creative agency focused on UX/UI, multimedia, and AI-driven projects, including films and experimental digital productions.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Design</li><li>Podcast Production</li></ul><a class="pill pill--solid" href="https://www.flostudios.ai/" target="_blank" rel="noopener" aria-label="Learn more about FloStudios (opens flostudios.ai)">Learn more<span class="sr"> about FloStudios</span></a></div></article><article class="mcard mcard--photo" style="--c:#17C6E0;--img:var(--img-cs_humanoid-robots);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:50%;--media-position-y-m:0%" id="cs-4" data-cat="robotics" aria-roledescription="slide" aria-label="4 of 17: Humanoid Robots"><div class="mcard-art" role="img" aria-label="A silver and black humanoid robot with a glowing blue visor, standing and shifting its weight against a dark background"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/humanoid-robots.mp4" data-poster="media/case-studies/posters/humanoid-robots.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Robotics Initiative</p><h3>Humanoid Robots</h3><p>Initiative to develop and distribute customizable robots through a marketplace connecting manufacturers and users.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Robotics</li></ul><a class="pill pill--solid" href="https://www.robocollective.ai/" target="_blank" rel="noopener" aria-label="Learn more about Humanoid Robots (opens robocollective.ai)">Learn more<span class="sr"> about Humanoid Robots</span></a></div></article><article class="mcard mcard--photo" style="--c:#2F6FD8;--img:var(--img-cs_hephaestus-international);--media-position-x:30%;--media-position-y:100%;--media-position-x-m:8%;--media-position-y-m:100%;--scrim-b:.85" id="cs-5" data-cat="research" aria-roledescription="slide" aria-label="5 of 17: Hephaestus International"><div class="mcard-art" role="img" aria-label="A classical stone colonnade with a flame growing in a brazier"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/hephaestus-international.mp4" data-poster="media/case-studies/posters/hephaestus-international.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Experiential Institute</p><h3>Hephaestus International</h3><p>Experiential learning institute focused on innovation, education, and advanced technology development.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Research &amp; Institutes</li></ul><a class="pill pill--solid" href="https://hephaestus.international/" target="_blank" rel="noopener" aria-label="Learn more about Hephaestus International (opens hephaestus.international)">Learn more<span class="sr"> about Hephaestus International</span></a></div></article><article class="mcard mcard--photo mcard--inset" style="--c:#D12B3A;--img:var(--img-cs_tarrl);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:50%;--media-position-y-m:0%;--inset:27%" id="cs-6" data-cat="robotics" aria-roledescription="slide" aria-label="6 of 17: TARRL"><div class="mcard-art" role="img" aria-label="Two humanoid robots, one in black and one in white, moving side by side against a dark background"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/tarrl.mp4" data-poster="media/case-studies/posters/tarrl.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Robotics Research Lab</p><h3>TARRL</h3><p>Research lab portal dedicated to advanced robotics development and experimentation.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Front-end</li><li>Design</li></ul><a class="pill pill--solid" href="https://www.tarrl.org/" target="_blank" rel="noopener" aria-label="Learn more about TARRL (opens tarrl.org)">Learn more<span class="sr"> about TARRL</span></a></div></article><article class="mcard mcard--photo" style="--c:#8FA3B5;--img:var(--img-cs_flolabs-innovations-group);--media-position-x:40%;--media-position-y:0%;--media-position-x-m:15%;--media-position-y-m:0%;--scrim-t1:.62;--scrim-tm:.34;--scrim-b:.88" id="cs-7" data-cat="hubs" aria-roledescription="slide" aria-label="7 of 17: FloLabs Innovations Group"><div class="mcard-art" role="img" aria-label="Profile of an AI robot head in blue and orange data light coming into focus"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/flolabs-innovations-group.mp4" data-poster="media/case-studies/posters/flolabs-innovations-group.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Corporate Platform</p><h3>FloLabs Innovations Group</h3><p>Platform showcasing AI projects, partnerships, and innovation initiatives across the organization.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Group &amp; Global Hubs</li></ul><a class="pill pill--solid" href="https://www.flolabsinnovations.com/" target="_blank" rel="noopener" aria-label="Learn more about FloLabs Innovations Group (opens flolabsinnovations.com)">Learn more<span class="sr"> about FloLabs Innovations Group</span></a></div></article><article class="mcard mcard--photo" style="--c:#3B6FE0;--img:var(--img-cs_flolabs-international);--media-position-x:55%;--media-position-y:0%;--media-position-x-m:62%;--media-position-y-m:0%;--scrim-t1:.66;--scrim-b:.94" id="cs-8" data-cat="hubs" aria-roledescription="slide" aria-label="8 of 17: FloLabs International"><div class="mcard-art" role="img" aria-label="A white humanoid service robot looking at the camera and turning its head"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/flolabs-international.mp4" data-poster="media/case-studies/posters/flolabs-international.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Global Hub</p><h3>FloLabs International</h3><p>Global hub highlighting FloLabs&#x27; mission, projects, and collaboration opportunities.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Design</li></ul><a class="pill pill--solid" href="https://www.flolabs.international/" target="_blank" rel="noopener" aria-label="Learn more about FloLabs International (opens flolabs.international)">Learn more<span class="sr"> about FloLabs International</span></a></div></article><article class="mcard mcard--product" style="--c:#B8742A;--img:var(--img-cs_moodchanger-for-pets);--cbg:#dfdbd6;--media-position-x:50%;--media-position-y:40%;--media-position-x-m:50%;--media-position-y-m:55%" id="cs-9" data-cat="ai" aria-roledescription="slide" aria-label="9 of 17: MoodChanger for Pets"><div class="mcard-art" role="img" aria-label="A dog and a cat resting together, then sitting up and looking aside"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/moodchanger-for-pets.mp4" data-poster="media/case-studies/posters/moodchanger-for-pets.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Pet Wellness Platform</p><h3>MoodChanger for Pets</h3><p>Extension of MoodChanger using AI and wearable data to monitor and improve pets&#x27; health and behavior.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>MoodChanger</li><li>Pet Science</li></ul><a class="pill pill--solid" href="https://www.moodchanger.ai/pets" target="_blank" rel="noopener" aria-label="Learn more about MoodChanger for Pets (opens moodchanger.ai/pets)">Learn more<span class="sr"> about MoodChanger for Pets</span></a></div></article><article class="mcard mcard--photo" style="--c:#8F7CF5;--img:var(--img-cs_flobrain);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:50%;--media-position-y-m:0%" id="cs-10" data-cat="ai" aria-roledescription="slide" aria-label="10 of 17: FloBrain"><div class="mcard-art" role="img" aria-label="A glowing purple brain with orbiting light trails, the FloBrain emblem"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/flobrain.mp4" data-poster="media/case-studies/posters/flobrain.webp"></video></div><div class="mcard-top"><p class="mcard-cat">AI Initiative</p><h3>FloBrain</h3><p>AI-native initiative focused on knowledge workflows, intelligent assistants, and practical team productivity systems.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Multi-modal perception</li><li>Front-end</li><li>Back-end</li><li>Design</li><li>Internet of Things</li></ul><a class="pill pill--solid" href="https://www.flobrain.ai/" target="_blank" rel="noopener" aria-label="Learn more about FloBrain (opens flobrain.ai)">Learn more<span class="sr"> about FloBrain</span></a></div></article><article class="mcard mcard--photo" style="--c:#F26A1B;--img:var(--img-cs_connecting-the-dots);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:50%;--media-position-y-m:0%" id="cs-11" data-cat="design" aria-roledescription="slide" aria-label="11 of 17: Connecting The Dots"><div class="mcard-art" role="img" aria-label="An orange hand-shaped network of connected dots pulsing with light, the Connecting The Dots emblem"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/connecting-the-dots.mp4" data-poster="media/case-studies/posters/connecting-the-dots.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Cross-Disciplinary Initiative</p><h3>Connecting The Dots</h3><p>Cross-disciplinary initiative connecting ideas, teams, and execution into clearer and more actionable outcomes.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Podcast Production</li></ul><a class="pill pill--solid" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener" aria-label="Learn more about Connecting The Dots (opens youtube.com/@flolabsinnovation)">Learn more<span class="sr"> about Connecting The Dots</span></a></div></article><article class="mcard mcard--photo" style="--c:#17A673;--img:var(--img-cs_flotravel);--media-position-x:50%;--media-position-y:0%;--media-position-x-m:50%;--media-position-y-m:0%" id="cs-12" data-cat="ai" aria-roledescription="slide" aria-label="12 of 17: FloTravel"><div class="mcard-art" role="img" aria-label="An airliner flying along a glowing route over a map of the United States covered in colourful pins"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/flotravel.mp4" data-poster="media/case-studies/posters/flotravel.webp"></video></div><div class="mcard-top"><p class="mcard-cat">AI Travel Platform</p><h3>FloTravel</h3><p>AI-powered travel planning platform that organizes trips, including flights, hotels, and activities in one place.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>AI &amp; Software</li></ul><a class="pill pill--solid" href="https://www.flomadtravel.com/" target="_blank" rel="noopener" aria-label="Learn more about FloTravel (opens flomadtravel.com)">Learn more<span class="sr"> about FloTravel</span></a></div></article><article class="mcard mcard--photo" style="--c:#E5322D;--img:var(--img-cs_legal-ethics-ventures-institute);--media-position-x:40%;--media-position-y:0%;--media-position-x-m:40%;--media-position-y-m:0%" id="cs-13" data-cat="research" aria-roledescription="slide" aria-label="13 of 17: Legal &amp; Ethics Ventures Institute"><div class="mcard-art" role="img" aria-label="A statue of Lady Justice holding a sword and scales on a building facade"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/legal-ethics-ventures-institute.mp4" data-poster="media/case-studies/posters/legal-ethics-ventures-institute.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Legal &amp; Ethics Institute</p><h3>Legal &amp; Ethics Ventures Institute</h3><p>Remote-first, hands-on institute for legal, ethics, and AI venture projects.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Research &amp; Institutes</li></ul><a class="pill pill--solid" href="https://www.legalethicsventuresinstitute.com/" target="_blank" rel="noopener" aria-label="Learn more about Legal &amp; Ethics Ventures Institute (opens legalethicsventuresinstitute.com)">Learn more<span class="sr"> about Legal &amp; Ethics Ventures Institute</span></a></div></article><article class="mcard mcard--photo" style="--c:#2F6BFF;--img:var(--img-cs_space-ventures-institute);--media-position-x:50%;--media-position-y:50%;--media-position-x-m:50%;--media-position-y-m:50%;--scrim-t1:.58;--scrim-tm:.494" id="cs-14" data-cat="research" aria-roledescription="slide" aria-label="14 of 17: Space Ventures Institute"><div class="mcard-art" role="img" aria-label="A spacecraft with solar panels orbiting Earth above the clouds at sunrise"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/space-ventures-institute.mp4" data-poster="media/case-studies/posters/space-ventures-institute.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Venture Institute</p><h3>Space Ventures Institute</h3><p>Remote-first experiential venture institute that connects talent to space economy projects.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Research &amp; Institutes</li></ul><a class="pill pill--solid" href="https://www.spaceventuresinstitute.com/" target="_blank" rel="noopener" aria-label="Learn more about Space Ventures Institute (opens spaceventuresinstitute.com)">Learn more<span class="sr"> about Space Ventures Institute</span></a></div></article><article class="mcard mcard--photo" style="--c:#3FB6D9;--img:var(--img-cosmos);--media-position-y:52%;--media-filter:brightness(1.12)" id="cs-15" data-cat="space" aria-roledescription="slide" aria-label="15 of 17: Cosmos Intelligence"><div class="mcard-art" role="img" aria-label="The Milky Way across a night sky, from the CosmosIntelligence website"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/cosmos.mp4" data-poster="media/img/cosmos.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Research Initiative</p><h3>Cosmos Intelligence</h3><p>Open research and product initiative using AI to study cosmic-scale structure and signals in public space data.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Space</li></ul><a class="pill pill--solid" href="https://www.cosmosintelligence.org/" target="_blank" rel="noopener" aria-label="Learn more about Cosmos Intelligence (opens cosmosintelligence.org)">Learn more<span class="sr"> about Cosmos Intelligence</span></a></div></article><article class="mcard mcard--photo" style="--c:#3FB6D9;--img:var(--img-cs_space-buddy);--media-position-x:50%;--media-position-y:50%;--media-position-x-m:50%;--media-position-y-m:50%;--scrim-t1:.54;--scrim-b:.88" id="cs-16" data-cat="space" aria-roledescription="slide" aria-label="16 of 17: Space Buddy"><div class="mcard-art" role="img" aria-label="An astronaut on a spacewalk above Earth, shown close up and then from a distance"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/space-buddy.mp4" data-poster="media/case-studies/posters/space-buddy.webp"></video></div><div class="mcard-top"><p class="mcard-cat">AI Universe Explorer</p><h3>Space Buddy</h3><p>An AI-powered interactive universe explorer, currently in development.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>Space</li></ul><a class="pill pill--solid" href="https://www.cosmosintelligence.org/product/space-buddy/" target="_blank" rel="noopener" aria-label="Learn more about Space Buddy (opens cosmosintelligence.org)">Learn more<span class="sr"> about Space Buddy</span></a></div></article><article class="mcard mcard--photo" style="--c:#2F8BE6;--img:var(--img-cs_athletic-performance-intelligence);--media-position-x:50%;--media-position-y:50%;--media-position-x-m:50%;--media-position-y-m:50%;--scrim-t1:.56;--scrim-tm:.494" id="cs-17" data-cat="ai" aria-roledescription="slide" aria-label="17 of 17: Athletic Performance Intelligence"><div class="mcard-art" role="img" aria-label="A swimmer in a butterfly stroke in a pool, changing to a footballer’s boot on a ball"><video class="vid" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" data-src="media/case-studies/athletic-performance-intelligence.mp4" data-poster="media/case-studies/posters/athletic-performance-intelligence.webp"></video></div><div class="mcard-top"><p class="mcard-cat">Sports Performance</p><h3>Athletic Performance Intelligence</h3><p>Hardware-agnostic system that integrates multi-source athlete data into actionable insights, powered by FloBrain.</p></div><div class="mcard-foot"><ul class="tags" aria-label="Project tags"><li>AI &amp; Software</li></ul><a class="pill pill--solid" href="https://www.athleticperformanceintelligence.com/" target="_blank" rel="noopener" aria-label="Learn more about Athletic Performance Intelligence (opens athleticperformanceintelligence.com)">Learn more<span class="sr"> about Athletic Performance Intelligence</span></a></div></article><!--/bcu:cards-->
+  </div>
+  <div class="wrap rail-ctl">
+    <span class="rail-count" id="rail-count" aria-live="polite">1 of 17</span>
+    <div class="ticks" id="rail-ticks"><button class="tick" data-i="0" aria-label="Go to 1 of 17: MoodChanger"></button><button class="tick" data-i="1" aria-label="Go to 2 of 17: CAIPO"></button><button class="tick" data-i="2" aria-label="Go to 3 of 17: FloStudios"></button><button class="tick" data-i="3" aria-label="Go to 4 of 17: Humanoid Robots"></button><button class="tick" data-i="4" aria-label="Go to 5 of 17: Hephaestus International"></button><button class="tick" data-i="5" aria-label="Go to 6 of 17: TARRL"></button><button class="tick" data-i="6" aria-label="Go to 7 of 17: FloLabs Innovations Group"></button><button class="tick" data-i="7" aria-label="Go to 8 of 17: FloLabs International"></button><button class="tick" data-i="8" aria-label="Go to 9 of 17: MoodChanger for Pets"></button><button class="tick" data-i="9" aria-label="Go to 10 of 17: FloBrain"></button><button class="tick" data-i="10" aria-label="Go to 11 of 17: Connecting The Dots"></button><button class="tick" data-i="11" aria-label="Go to 12 of 17: FloTravel"></button><button class="tick" data-i="12" aria-label="Go to 13 of 17: Legal &amp; Ethics Ventures Institute"></button><button class="tick" data-i="13" aria-label="Go to 14 of 17: Space Ventures Institute"></button><button class="tick" data-i="14" aria-label="Go to 15 of 17: Cosmos Intelligence"></button><button class="tick" data-i="15" aria-label="Go to 16 of 17: Space Buddy"></button><button class="tick" data-i="16" aria-label="Go to 17 of 17: Athletic Performance Intelligence"></button></div>
+    <div class="rail-btns">
+      <button class="round-btn rail-pause" id="rail-pause" type="button" data-state="playing" aria-label="Pause card animations" hidden><svg class="i-pause" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg></button>
+      <button class="round-btn" id="rail-prev" aria-label="Previous project" disabled><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="round-btn" id="rail-next" aria-label="Next project"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. why choose ============ -->
+<section class="sec sec--why" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <header class="why-head">
+      <div><p class="eyebrow">What Makes Us Different</p><h2 id="why-h">Why Choose Bootcamp University</h2></div>
+      <p class="sec-sub">Most programs teach you skills and send you into the job market alone. We place you inside real work from day one, so your education and your career start at the same time.</p>
+    </header>
+    <div class="why-grid">
+      <article class="why-feat rv"><div class="proof" role="img" aria-label="Real project work: the first row of BCU's Projects page, and the FloLabs Innovations Group and FloStudios websites"><span class="m m1" style="--img:var(--img-w_projects)"></span><span class="m m2" style="--img:var(--img-w_figroup)"></span><span class="m m3" style="--img:var(--img-w_flostudios)"></span></div><p class="why-cap">Real project work: BCU's Projects page and two FloLabs project sites</p><h3>Learn with Real Internship</h3><p class="why-feat-p">Work alongside fellow students and seasoned professionals to tackle <strong>live assignments</strong>. Build your expertise through <strong>side-by-side collaboration</strong> on <strong>projects that actually matter</strong>.</p></article>
+      <ol class="why-rows"><li class="why-r rv" style="--d:0ms"><div class="why-r-t"><h3>Cooperative Education Model</h3><p>Follow a structured journey from <strong>learning to earning</strong>. Master <strong>professional standards</strong> and internal workflows to transition from an intern role to a <strong>paid contributor</strong>.</p></div><span class="why-th" style="--img:var(--img-tw_desk);--pos:50% 50%" role="img" aria-label="A person at a desk with printed planning sheets, in a video call with a remote team on a laptop"></span></li><li class="why-r rv" style="--d:60ms"><div class="why-r-t"><h3>Hands-on Projects</h3><p>Focus on <strong>execution over theory</strong>. Build a portfolio of <strong>real-world deliverables</strong> that provide <strong>tangible proof</strong> of your capabilities to global employers.</p></div><span class="why-th" style="--img:var(--img-tw_caipo);--pos:50% 50%" role="img" aria-label="The CAIPO device, a black capsule-shaped unit on a light background"></span></li><li class="why-r rv" style="--d:120ms"><div class="why-r-t"><h3>Global Community</h3><p>Join an <strong>international network</strong> of ambitious peers. Build your <strong>professional circle</strong> from day one by collaborating with a <strong>diverse community</strong> from all over the world.</p></div><span class="why-th" style="--img:var(--img-tw_call);--pos:50% 50%" role="img" aria-label="A video call on a laptop screen with a diverse group of remote participants"></span></li><li class="why-r rv" style="--d:180ms"><div class="why-r-t"><h3>Industry-Recognized Skills</h3><p>Gain the technical expertise and credentials currently in <strong>high demand</strong>. Master the <strong>tools and workflows</strong> that <strong>top companies</strong> actually use to get results.</p></div><span class="why-th" style="--img:var(--img-tw_g1);--pos:50% 50%" role="img" aria-label="A silver and black humanoid robot standing against a dark background"></span></li><li class="why-r rv" style="--d:240ms"><div class="why-r-t"><h3>Interdisciplinary Collaboration</h3><p>Work where <strong>different fields</strong> meet. Learn to synchronize your skills with students and experts from <strong>design, tech, and business teams</strong> to solve <strong>complex problems</strong> together.</p></div><span class="why-th" style="--img:var(--img-tw_eeg);--pos:50% 40%" role="img" aria-label="A woman relaxing in an armchair wearing the MoodChanger EEG headband and an ear sensor"></span></li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. statement band ============ -->
+<section class="night matters" id="matters" aria-labelledby="m-h">
+  <div class="wrap">
+    <p class="eyebrow">Why It Matters</p>
+    <h2 id="m-h" class="statement-big rv"><span>Stop studying the future.</span> <span class="hl">Start building it.</span></h2>
+    <p class="statement-p rv">We bridge the gap between theory and employment. By the time you finish, you won't just have a verified record of your hours; you'll have a resume filled with real-world impact.</p>
+  </div>
+</section>
+
+<!-- ============ 5. progression and tiers (BCU How It Works page) ============ -->
+<section class="sec" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Progression</p>
+        <h2 id="how-h">From learning to earning, in four stages</h2>
+        <p class="sec-sub">Moving up is earned against 500 logged hours, 450 on projects and 50 in masterclasses, and a successful review of your project output. It is not automatic.</p>
+      </div>
+      <a class="pill pill--line" href="https://www.bootcampuniversity.org/resources/how-it-works" target="_blank" rel="noopener">How it works <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <ol class="steps">
+      <li class="step step--1 rv"><span class="step-k">Stage 01 &middot; Tier 1</span><span class="step-n" aria-hidden="true">01</span><h3>Active Contribution</h3><p>Work on project tracks and masterclasses.</p><p class="step-meta">500 hours in total: 450 project hours plus 50 masterclass hours. $500 up front plus $50 per month.</p></li>
+      <li class="step step--2 rv" style="--d:80ms"><span class="step-k">Stage 02 &middot; Tier 2</span><span class="step-n" aria-hidden="true">02</span><h3>Earn While You Grow</h3><p>Move into contributor roles on internal projects. Qualified contributors can receive a stipend.</p><p class="step-meta">Typically 3&ndash;4 months. Any stipend is region-based and performance-based.</p></li>
+      <li class="step step--3 rv" style="--d:160ms"><span class="step-k">Stage 03 &middot; Tier 3</span><span class="step-n" aria-hidden="true">03</span><h3>Leadership &amp; Ownership</h3><p>Manage deliverables, lead peer teams, and mentor incoming interns.</p><p class="step-meta">Typically 4&ndash;6 months. Earning potential can rise with responsibility; it is not guaranteed.</p></li>
+      <li class="step step--4 rv" style="--d:240ms"><span class="step-k">Stage 04 &middot; Exit</span><span class="step-n" aria-hidden="true">04</span><h3>Career Launch</h3><p>Leave with a verified professional track record and a global network.</p><p class="step-meta">The exit stage. Not a paid tier.</p></li>
+    </ol>
+    <p class="fine">The 500 Tier 1 hours include 50 masterclass hours. Stage durations are typical, not guaranteed, and subject to change. Stipends are performance-based and region-adjusted, amounts are not published, and no stipend or job is guaranteed. Scholarships and payment plans are still being confirmed.</p>
+    <dl class="facts">
+      <div><dt class="num">39</dt><dd>Internship roles open now</dd></div>
+      <div><dt class="num">500</dt><dd>Hours in Tier 1: 450 project plus 50 masterclass</dd></div>
+      <div><dt class="num">3</dt><dd>Tiers, from contributor to lead</dd></div>
+      <div><dt>Remote-first</dt><dd>With on-site locations in Austin/Texas and Lemnos/Greece</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ 6. careers ============ -->
+<section class="sec sec--soft" id="careers" aria-labelledby="car-h">
+  <div class="wrap">
+    <div class="car-head">
+      <div>
+        <h2 id="car-h">Career Opportunities</h2>
+        <p class="sec-sub">Our interdisciplinary curriculum is designed to prepare you for the most in-demand roles across the global tech landscape. Discover the industries where you can build a high-impact professional future.</p>
+        <div class="btn-row"><a class="pill pill--solid" href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Join us!</a></div>
+      </div>
+      <div class="car-39">
+        <p class="car-big num" aria-hidden="true">39</p>
+        <h3><span class="sr">39 </span>Internship Paths to Choose From</h3>
+        <p>We recognize that every professional journey is unique. That is the core of our approach.</p>
+        <p>Whether your passion lies in AI, business strategy, scientific research, or creative design, you can start contributing to your field from day one.</p>
+      </div>
+    </div>
+    <div class="ctabs">
+      <div class="ctab-list" role="tablist" aria-label="Career categories" aria-orientation="vertical"><button class="ctab" role="tab" id="ct-0" aria-controls="cp-0" aria-selected="true" tabindex="0"><span class="ctab-t">Technology &amp; AI (Build the Future)</span><span class="ctab-n">6 roles</span></button><button class="ctab" role="tab" id="ct-1" aria-controls="cp-1" aria-selected="false" tabindex="-1"><span class="ctab-t">Robotics &amp; Engineering (Hands-On Innovation)</span><span class="ctab-n">6 roles</span></button><button class="ctab" role="tab" id="ct-2" aria-controls="cp-2" aria-selected="false" tabindex="-1"><span class="ctab-t">Science, Research &amp; Advanced Fields</span><span class="ctab-n">6 roles</span></button><button class="ctab" role="tab" id="ct-3" aria-controls="cp-3" aria-selected="false" tabindex="-1"><span class="ctab-t">Business, Marketing &amp; Growth</span><span class="ctab-n">7 roles</span></button><button class="ctab" role="tab" id="ct-4" aria-controls="cp-4" aria-selected="false" tabindex="-1"><span class="ctab-t">Operations, Product &amp; Management</span><span class="ctab-n">5 roles</span></button><button class="ctab" role="tab" id="ct-5" aria-controls="cp-5" aria-selected="false" tabindex="-1"><span class="ctab-t">Creative, Media &amp; Communication</span><span class="ctab-n">5 roles</span></button><button class="ctab" role="tab" id="ct-6" aria-controls="cp-6" aria-selected="false" tabindex="-1"><span class="ctab-t">Emerging &amp; Interdisciplinary Fields</span><span class="ctab-n">4 roles</span></button></div>
+      <div class="ctab-panels"><div class="cpanel" role="tabpanel" id="cp-0" aria-labelledby="ct-0"><p class="cpanel-sub">Work on cutting-edge systems shaping tomorrow:</p><ul class="roles"><li>AI/AGI Intern</li><li>Machine Learning Engineering Intern</li><li>Computer Vision Engineering Intern</li><li>Prompt Engineer Intern</li><li>Software Development Intern</li><li>Front-end Developer Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-1" aria-labelledby="ct-1" hidden><p class="cpanel-sub">Design, build, and integrate real-world systems:</p><ul class="roles"><li>Robotics Engineering Intern</li><li>Mechatronics Engineering Intern</li><li>Embedded Systems Intern</li><li>Sensor Integration Intern</li><li>Control Systems Engineering Intern</li><li>Human-Robot Interaction Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-2" aria-labelledby="ct-2" hidden><p class="cpanel-sub">Explore deep tech and scientific innovation:</p><ul class="roles"><li>Biomedical Engineering Intern</li><li>Neuroscience Intern</li><li>Quantum Engineer Intern</li><li>Space Science Intern</li><li>Research Associate Intern (Open-Source Projects)</li><li>Animal Science and Veterinary Research Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-3" aria-labelledby="ct-3" hidden><p class="cpanel-sub">Work directly on company growth and strategy:</p><ul class="roles"><li>Business Development and Sales Intern (AI and Robotics)</li><li>Marketing Intern</li><li>Digital Marketing Intern</li><li>SEO Specialist Intern</li><li>Social Media Intern</li><li>GTM Engineer Intern</li><li>GTM Influencer Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-4" aria-labelledby="ct-4" hidden><p class="cpanel-sub">Help build and run real companies:</p><ul class="roles"><li>Operations Intern</li><li>Project Management Intern</li><li>Product Development Intern (AI &amp; Robotics)</li><li>Quality Assurance Intern</li><li>Finance Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-5" aria-labelledby="ct-5" hidden><p class="cpanel-sub">Create content that reaches the world:</p><ul class="roles"><li>Content Marketing Intern</li><li>Journalism &amp; PR Intern</li><li>Podcast Production Intern</li><li>Technical Writing Intern</li><li>UI/UX Design Intern</li></ul></div><div class="cpanel" role="tabpanel" id="cp-6" aria-labelledby="ct-6" hidden><p class="cpanel-sub">Where tech meets new industries:</p><ul class="roles"><li>EdTech and Innovation Intern</li><li>Ethical and Legal Research Intern</li><li>Hospitality and Tourism Intern</li><li>Sport Science Intern</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. learning experience (BCU Community Playbook) ============ -->
+<section class="sec" id="learning" aria-labelledby="le-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">The learning experience</p>
+        <h2 id="le-h">Learn through real work, with a team</h2>
+        <p class="sec-sub">Masterclasses give you the foundations. Projects, peer review and mentorship turn those foundations into experience you can show.</p>
+      </div>
+      <a class="pill pill--line" href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener">Community Playbook <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="learn">
+      <a class="learn-feat rv" href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener"><ul class="learn-fmt" aria-hidden="true"><li>Videos</li><li>Articles</li><li>Podcasts</li></ul><div class="learn-feat-in"><h3>Masterclasses on your schedule</h3><p>Asynchronous videos, articles, and podcasts you can take at your own pace.</p><span class="more">Read the playbook <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+      <ul class="learn-list">
+        <li class="rv" style="--d:60ms"><a href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener"><h3>Brainwriting after every masterclass</h3><p>You give feedback, suggest implementations, and help decide whether a resource stays in the curriculum.</p><span class="more">Read the playbook <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+        <li class="rv" style="--d:120ms"><a href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener"><h3>Peer review and mentorship</h3><p>Advancement needs a successful review of your project output. Tier 3 members act as team leads for Tier 1.</p><span class="more">Read the playbook <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+        <li class="rv" style="--d:180ms"><a href="https://www.bootcampuniversity.org/resources/how-it-works" target="_blank" rel="noopener"><h3>A documented record</h3><p>A project timer logs your hours, and official verification of hours and contributions comes at milestones.</p><span class="more">How it works <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+      </ul>
+    </div>
+    <div class="learn-proof">
+<figure class="lp lp--doc rv"><ul class="pb-cards" role="list"><li class="pb-card"><span class="pb-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5C5.5 4.4 8.8 4.4 12 6c3.2-1.6 6.5-1.6 9-.5v13c-2.5-1.1-5.8-1.1-9 .5-3.2-1.6-6.5-1.6-9-.5z"/><path d="M12 6v13"/></svg></span><h4>Asynchronous Masterclasses</h4><p>Access a curated library of videos, articles, and podcasts on your own schedule. These resources provide the technical and strategic context required for your specific project track.</p></li><li class="pb-card"><span class="pb-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4.2L16.6 4.2a2 2 0 0 1 2.8 0l.4.4a2 2 0 0 1 0 2.8L8.2 19z"/><path d="M14.5 6.3l3.2 3.2"/></svg></span><h4>The Brainwriting Process</h4><p>Every masterclass is followed by a brainwriting session. This is your opportunity to provide content-based feedback, suggest practical project implementations, and evaluate if the resource should remain a core part of the curriculum for future interns.</p></li><li class="pb-card"><span class="pb-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2 5.2-5.2 2 2-5.2z"/></svg></span><h4>Self-Guided Specialization</h4><p>Use our internal knowledge base to sharpen your skills at your own pace. Your brainwriting contributions help the community identify which resources are most effective for real-world execution.</p></li></ul><figcaption><b>Learning materials</b> From the <a href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener">Community Playbook</a>, section "Learning &amp; Masterclasses".</figcaption></figure>
+<figure class="lp lp--vid rv" style="--d:70ms"><a class="lp-img" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener" aria-label="Open the FloLabs YouTube channel"><span class="lp-pic" role="img" aria-label="A team member on a laptop in a video call with remote colleagues" style="--img:var(--img-l_session)"></span></a><figcaption><b>Videos</b> Recorded FloLabs team sessions and walkthroughs from the project YouTube channel. They are not formal masterclasses.</figcaption></figure>
+      <figure class="lp lp--pod rv" style="--d:140ms"><a class="lp-img" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener" aria-label="Open the Connecting The Dots podcast on the FloLabs YouTube channel"><span class="lp-pic" role="img" aria-label="Cover of the Connecting The Dots podcast: an orange hand-shaped network of connected dots" style="--img:var(--img-ctd_card)"></span></a><figcaption><b>Podcasts</b> Connecting The Dots, from the FloLabs YouTube channel.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. ecosystem: every project, grouped (generated from tools/projects.json) ============ -->
+<section class="sec sec--soft" id="ecosystem" aria-labelledby="eco-h">
+  <div class="wrap">
+    <div class="eco">
+      <div class="eco-intro">
+        <p class="eyebrow">The ecosystem</p>
+        <h2 id="eco-h">An ecosystem, not a classroom</h2>
+        <div class="eco-fig" aria-hidden="false"><span class="eco-big">17</span><span class="eco-cap">initiatives<br>across six groups</span></div>
+        <p class="eco-lede">Innovation Bootcamp University is built by FloLabs Innovations Group. Its project work sits across the Hephaestus and FloLabs ecosystem, with live initiatives instead of simulations.</p>
+        <dl class="eco-pts">
+          <div class="rv"><dt>Live initiatives</dt><dd>Contribute to real projects inside FloLabs Innovations Group instead of simulations.</dd></div>
+          <div class="rv" style="--d:60ms"><dt>Interdisciplinary teams</dt><dd>Learn alongside students and experts from design, tech, and business teams.</dd></div>
+          <div class="rv" style="--d:120ms"><dt>Asynchronous by default</dt><dd>Written updates in project channels keep teams in step across time zones.</dd></div>
+          <div class="rv" style="--d:180ms"><dt>A verified record</dt><dd>Hours and contributions are verified at milestones, so your experience is provable.</dd></div>
+        </dl>
+        <a class="more" href="#projects">Read the 17 case studies <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="eco-groups">
+        <p class="eco-count">17 initiatives in six kinds of work. Each link opens that initiative's own site.</p>
+        <!--bcu:eco--><nav class="eco-idx" aria-label="Jump to a group of initiatives"><ul><li><a href="#eg-0"><span>AI &amp; Software</span><small>6</small></a></li><li><a href="#eg-1"><span>Robotics</span><small>2</small></a></li><li><a href="#eg-2"><span>Space</span><small>2</small></a></li><li><a href="#eg-3"><span>Research &amp; Institutes</span><small>3</small></a></li><li><a href="#eg-4"><span>Design &amp; Creative</span><small>2</small></a></li><li><a href="#eg-5"><span>Group &amp; Global Hubs</span><small>2</small></a></li></ul></nav><section class="eco-g rv" aria-labelledby="eg-0"><h3 id="eg-0"><span>AI &amp; Software</span><small>6</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://www.moodchanger.ai/" target="_blank" rel="noopener" aria-label="MoodChanger (opens moodchanger.ai)"><span class="eco-no" aria-hidden="true">01</span><strong class="eco-name">MoodChanger</strong><span class="eco-d">AI platform for emotional well-being that analyzes user input and provides personalized advice to improve mood and reduce stress.</span><span class="eco-h">moodchanger.ai <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.caipo.ai/" target="_blank" rel="noopener" aria-label="CAIPO (opens caipo.ai)"><span class="eco-no" aria-hidden="true">02</span><strong class="eco-name">CAIPO</strong><span class="eco-d">Wearable AI assistant that records and analyzes audio and video to generate summaries, insights, and boost productivity.</span><span class="eco-h">caipo.ai <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.moodchanger.ai/pets" target="_blank" rel="noopener" aria-label="MoodChanger for Pets (opens moodchanger.ai/pets)"><span class="eco-no" aria-hidden="true">03</span><strong class="eco-name">MoodChanger for Pets</strong><span class="eco-d">Extension of MoodChanger using AI and wearable data to monitor and improve pets&#x27; health and behavior.</span><span class="eco-h">moodchanger.ai/pets <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.flobrain.ai/" target="_blank" rel="noopener" aria-label="FloBrain (opens flobrain.ai)"><span class="eco-no" aria-hidden="true">04</span><strong class="eco-name">FloBrain</strong><span class="eco-d">AI-native initiative focused on knowledge workflows, intelligent assistants, and practical team productivity systems.</span><span class="eco-h">flobrain.ai <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.flomadtravel.com/" target="_blank" rel="noopener" aria-label="FloTravel (opens flomadtravel.com)"><span class="eco-no" aria-hidden="true">05</span><strong class="eco-name">FloTravel</strong><span class="eco-d">AI-powered travel planning platform that organizes trips, including flights, hotels, and activities in one place.</span><span class="eco-h">flomadtravel.com <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.athleticperformanceintelligence.com/" target="_blank" rel="noopener" aria-label="Athletic Performance Intelligence (opens athleticperformanceintelligence.com)"><span class="eco-no" aria-hidden="true">06</span><strong class="eco-name">Athletic Performance Intelligence</strong><span class="eco-d">Hardware-agnostic system that integrates multi-source athlete data into actionable insights, powered by FloBrain.</span><span class="eco-h">athleticperformanceintelligence.com <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><section class="eco-g rv" aria-labelledby="eg-1"><h3 id="eg-1"><span>Robotics</span><small>2</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://www.robocollective.ai/" target="_blank" rel="noopener" aria-label="Humanoid Robots (opens robocollective.ai)"><span class="eco-no" aria-hidden="true">07</span><strong class="eco-name">Humanoid Robots</strong><span class="eco-d">Initiative to develop and distribute customizable robots through a marketplace connecting manufacturers and users.</span><span class="eco-h">robocollective.ai <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.tarrl.org/" target="_blank" rel="noopener" aria-label="TARRL (opens tarrl.org)"><span class="eco-no" aria-hidden="true">08</span><strong class="eco-name">TARRL</strong><span class="eco-d">Research lab portal dedicated to advanced robotics development and experimentation.</span><span class="eco-h">tarrl.org <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><section class="eco-g rv" aria-labelledby="eg-2"><h3 id="eg-2"><span>Space</span><small>2</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://www.cosmosintelligence.org/" target="_blank" rel="noopener" aria-label="Cosmos Intelligence (opens cosmosintelligence.org)"><span class="eco-no" aria-hidden="true">09</span><strong class="eco-name">Cosmos Intelligence</strong><span class="eco-d">Open research and product initiative using AI to study cosmic-scale structure and signals in public space data.</span><span class="eco-h">cosmosintelligence.org <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.cosmosintelligence.org/product/space-buddy/" target="_blank" rel="noopener" aria-label="Space Buddy (opens cosmosintelligence.org)"><span class="eco-no" aria-hidden="true">10</span><strong class="eco-name">Space Buddy</strong><span class="eco-d">An AI-powered interactive universe explorer, currently in development.</span><span class="eco-h">cosmosintelligence.org <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><section class="eco-g rv" aria-labelledby="eg-3"><h3 id="eg-3"><span>Research &amp; Institutes</span><small>3</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://hephaestus.international/" target="_blank" rel="noopener" aria-label="Hephaestus International (opens hephaestus.international)"><span class="eco-no" aria-hidden="true">11</span><strong class="eco-name">Hephaestus International</strong><span class="eco-d">Experiential learning institute focused on innovation, education, and advanced technology development.</span><span class="eco-h">hephaestus.international <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.legalethicsventuresinstitute.com/" target="_blank" rel="noopener" aria-label="Legal &amp; Ethics Ventures Institute (opens legalethicsventuresinstitute.com)"><span class="eco-no" aria-hidden="true">12</span><strong class="eco-name">Legal &amp; Ethics Ventures Institute</strong><span class="eco-d">A remote-first, hands-on institute for legal, ethics, and AI venture projects with real-world execution.</span><span class="eco-h">legalethicsventuresinstitute.com <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.spaceventuresinstitute.com/" target="_blank" rel="noopener" aria-label="Space Ventures Institute (opens spaceventuresinstitute.com)"><span class="eco-no" aria-hidden="true">13</span><strong class="eco-name">Space Ventures Institute</strong><span class="eco-d">A remote-first experiential venture institute connecting talent to real space economy projects.</span><span class="eco-h">spaceventuresinstitute.com <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><section class="eco-g rv" aria-labelledby="eg-4"><h3 id="eg-4"><span>Design &amp; Creative</span><small>2</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://www.flostudios.ai/" target="_blank" rel="noopener" aria-label="FloStudios (opens flostudios.ai)"><span class="eco-no" aria-hidden="true">14</span><strong class="eco-name">FloStudios</strong><span class="eco-d">Creative agency focused on UX/UI, multimedia, and AI-driven projects, including films and experimental digital productions.</span><span class="eco-h">flostudios.ai <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener" aria-label="Connecting The Dots (opens youtube.com/@flolabsinnovation)"><span class="eco-no" aria-hidden="true">15</span><strong class="eco-name">Connecting The Dots</strong><span class="eco-d">Cross-disciplinary initiative connecting ideas, teams, and execution into clearer and more actionable outcomes.</span><span class="eco-h">youtube.com/@flolabsinnovation <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><section class="eco-g rv" aria-labelledby="eg-5"><h3 id="eg-5"><span>Group &amp; Global Hubs</span><small>2</small></h3><ul class="eco-l"><li><a class="eco-r" href="https://www.flolabsinnovations.com/" target="_blank" rel="noopener" aria-label="FloLabs Innovations Group (opens flolabsinnovations.com)"><span class="eco-no" aria-hidden="true">16</span><strong class="eco-name">FloLabs Innovations Group</strong><span class="eco-d">Platform showcasing AI projects, partnerships, and innovation initiatives across the organization.</span><span class="eco-h">flolabsinnovations.com <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li><li><a class="eco-r" href="https://www.flolabs.international/" target="_blank" rel="noopener" aria-label="FloLabs International (opens flolabs.international)"><span class="eco-no" aria-hidden="true">17</span><strong class="eco-name">FloLabs International</strong><span class="eco-d">Global hub highlighting FloLabs&#x27; mission, projects, and collaboration opportunities.</span><span class="eco-h">flolabs.international <svg class="chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul></section><!--/bcu:eco-->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. testimonial ============ -->
+<section class="sec sec--tight" id="testimonial" aria-labelledby="t-h">
+  <div class="wrap">
+    <div class="quote-panel rv">
+      <div class="quote-txt">
+        <p class="eyebrow">In their words</p>
+        <h2 id="t-h">Student Testimonial</h2>
+        <p class="sec-sub">Hear directly from Whitney about the internship journey.</p>
+      </div>
+      <div class="vframe">
+        <video controls playsinline preload="none" data-src="https://www.bootcampuniversity.org/testimonial-whitney.mp4" aria-label="Whitney, internship testimonial"></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. connecting the dots ============ -->
+<section class="sec sec--tight" id="podcast" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="podcast rv">
+      <div class="podcast-art" role="img" aria-label="The Connecting The Dots mark: a hand drawn as five connected dots"></div>
+      <div class="podcast-body">
+        <p class="eyebrow">Podcast Production</p>
+        <h2 id="p-h">Connecting The Dots</h2>
+        <p>Cross-disciplinary initiative connecting ideas, teams, and execution into clearer and more actionable outcomes.</p>
+        <div class="btn-row"><a class="pill pill--light" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener">Visit the FloLabs YouTube channel</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. FAQ ============ -->
+<section class="sec" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="faq-side"><h2 id="faq-h">FAQ</h2></div>
+    <div class="faq-main"><div class="faq"><details><summary>What makes Innovation Bootcamp University different?</summary><div class="faq-a"><p>We replace traditional classes with internship-based execution. You join a professional environment and start contributing to real internal projects from day one, rather than just studying theory.</p></div></details><details><summary>Do I need prior experience or coding skills?</summary><div class="faq-a"><p>No prior experience is required. We look for ambition and a "learn by doing" mindset. We offer pathways in engineering, design, marketing, business, and more, where coding is only required if it's essential to the role.</p></div></details><details><summary>How does progression through the tiers work?</summary><div class="faq-a"><p>Advancement is based on milestones and performance, and it is not automatic. Once you log the 500 hours of Tier 1 (450 project hours plus 50 masterclass hours) and your project output passes review against our quality benchmarks, you become eligible for Tier 2, the paid contributor tier, where qualified contributors can receive a stipend.</p></div></details><details><summary>How long are the programs?</summary><div class="faq-a"><p>The duration depends on your pace:</p><ul><li>Tier 1: 500 hours in total, made up of 450 project hours and 50 masterclass hours.</li><li>Tier 2: typically 3&ndash;4 months. Tier 3: typically 4&ndash;6 months. Both are estimates, not guarantees, and are subject to change based on project needs.</li></ul></div></details><details><summary>What does Tier 1 cost?</summary><div class="faq-a"><p>Tier 1 is $500 up front plus $50 per month, as listed on BCU's How It Works page. That page lists no fee for Tiers 2 and 3. Scholarship and payment plan options are still being confirmed.</p></div></details><details><summary>What kind of support will I receive?</summary><div class="faq-a"><p>You work in a collaborative environment with continuous feedback. You'll have access to seasoned professionals for technical reviews and peer team leads who support you through daily project challenges.</p></div></details><details><summary>Is the program fully remote?</summary><div class="faq-a"><p>Yes. We are a remote-first community. You can collaborate with our global teams from anywhere in the world as long as you have a stable internet connection. We also have on-site locations in Austin/Texas and Lemnos/Greece.</p></div></details><details><summary>How are the earnings/stipends calculated?</summary><div class="faq-a"><p>Stipends in Tiers 2 and 3 are performance-based and follow a region-adjusted model, so they are not guaranteed and the amounts are not published. Where a stipend applies, it is set according to the local economy of your country. The Community Playbook explains how your country of residence affects it and what documentation is needed to set up payments.</p></div></details><details><summary>What happens after I complete Tier 3?</summary><div class="faq-a"><p>You leave with a verified record of your hours and contributions, a portfolio of live project work and access to the alumni network. From there you can continue within the network, freelance, or apply for roles elsewhere. BCU does not guarantee employment or a particular outcome.</p></div></details><details><summary>Is financial support available?</summary><div class="faq-a"><p>Scholarship and payment plan options are still being confirmed. We are currently clarifying them, and none is promised until they are published.</p></div></details><details><summary>What does the application process look like?</summary><div class="faq-a"><p>The process is simple and focused on fit:</p><ul><li>Online application</li><li>Short interview to understand your goals</li><li>Technical assessment (for advanced tracks)</li></ul></div></details></div></div>
+  </div>
+</section>
+
+<!-- ============ 12. closing call to action ============ -->
+<section class="close" id="apply" aria-labelledby="c-h">
+  <div class="wrap close-in">
+    <h2 id="c-h">Graduate as a Working Professional.</h2>
+    <div class="close-side">
+      <p>The process is simple and focused on fit: an online application, a short interview to understand your goals, and a technical assessment for advanced tracks.</p>
+      <div class="btn-row"><a class="pill pill--solid pill--lg" href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Pre-Register</a><a class="pill pill--line pill--lg" href="#careers">Explore Internships</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ footer ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-about">
+        <p class="foot-name">Innovation Bootcamp University</p>
+        <p class="foot-by">by FloLabs Innovations Group</p>
+        <p class="foot-desc">A remote-first learning community where students build career-ready skills through real internships, interdisciplinary projects, and a path from learning to earning.</p>
+      </div>
+      <div class="foot-news">
+        <h3>Stay in touch</h3>
+        <p>Follow the newest updates from FloLabs:</p>
+        <div class="follow"><div class="follow-links"><a class="pill pill--line" href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener">YouTube</a><a class="pill pill--line" href="https://www.linkedin.com/company/flolabs-innovation/" target="_blank" rel="noopener">LinkedIn</a><a class="pill pill--line" href="https://www.facebook.com/people/Flo-Labs-RD/61572285432918/" target="_blank" rel="noopener">Facebook</a><a class="pill pill--line" href="https://www.instagram.com/flolabsinnovations/" target="_blank" rel="noopener">Instagram</a><a class="pill pill--line" href="https://www.tiktok.com/@flomadlabs" target="_blank" rel="noopener">TikTok</a><a class="pill pill--line" href="https://www.reddit.com/user/FloLabs_Innovations/" target="_blank" rel="noopener">Reddit</a></div></div>
+      </div>
+    </div>
+    <div class="foot-cols">
+      <div><h4>Navigation</h4><ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#careers">Internships</a></li>
+        <li><a href="https://www.bootcampuniversity.org/resources" target="_blank" rel="noopener">Resources</a></li>
+        <li><a href="https://www.bootcampuniversity.org/company" target="_blank" rel="noopener">About us</a></li>
+        <li><a href="https://www.bootcampuniversity.org/company/contact" target="_blank" rel="noopener">Contact</a></li></ul></div>
+      <div><h4>Educational opportunities</h4><ul>
+        <li><a href="https://www.bootcampuniversity.org/internships" target="_blank" rel="noopener">Careers</a></li>
+        <li><a href="https://www.bootcampuniversity.org/resources/how-it-works" target="_blank" rel="noopener">How it works</a></li>
+        <li><a href="https://www.bootcampuniversity.org/resources/community-playbook" target="_blank" rel="noopener">Community Playbook</a></li></ul></div>
+      <div><h4>FloLabs ecosystem</h4><ul>
+        <li><a href="https://www.flolabsinnovations.com/" target="_blank" rel="noopener">FloLabs Innovations Group</a></li>
+        <li><a href="https://www.flolabs.international/" target="_blank" rel="noopener">FloLabs International</a></li>
+        <li><a href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener">YouTube channel</a></li>
+        <li><a href="https://flolabsrd.notion.site/merch-background" target="_blank" rel="noopener">Merch</a></li></ul></div>
+      <div class="foot-projects"><h4>Projects and organizations</h4><ul><li><a href="https://www.athleticperformanceintelligence.com/" target="_blank" rel="noopener">Athletic Performance Intelligence</a></li><li><a href="https://www.caipo.ai/" target="_blank" rel="noopener">CAIPO</a></li><li><a href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener">Connecting the Dots</a></li><li><a href="http://cosmosintelligence.org/" target="_blank" rel="noopener">Cosmos Intelligence</a></li><li><a href="https://www.flomadtravel.com/" target="_blank" rel="noopener">Flo Travel</a></li><li><a href="https://www.flobrain.ai/" target="_blank" rel="noopener">FloBrain</a></li><li><a href="https://www.flolabsinnovations.com/" target="_blank" rel="noopener">FloLabs Innovations Group</a></li><li><a href="https://www.flolabs.international/" target="_blank" rel="noopener">FloLabs International</a></li><li><a href="https://www.flostudios.ai/" target="_blank" rel="noopener">FloStudios</a></li><li><a href="https://hephaestus.international/" target="_blank" rel="noopener">Hephaestus International</a></li><li><a href="https://www.bootcampuniversity.org/" target="_blank" rel="noopener">Innovation Bootcamp University</a></li><li><a href="https://www.moodchanger.ai/" target="_blank" rel="noopener">MoodChanger</a></li><li><a href="https://www.moodchanger.ai/pets" target="_blank" rel="noopener">MoodChanger for Pets</a></li><li><a href="https://www.legalethicsventuresinstitute.com/" target="_blank" rel="noopener">Legal &amp; Ethics Ventures Institute</a></li><li><a href="https://www.robocollective.ai/" target="_blank" rel="noopener">RoboCollective</a></li><li><a href="https://www.spaceventuresinstitute.com/" target="_blank" rel="noopener">Space Ventures Institute</a></li><li><a href="https://www.tarrl.org/" target="_blank" rel="noopener">TARRL</a></li></ul></div>
+      <div><h4>Social media</h4><ul>
+        <li><a href="https://www.youtube.com/@flolabsinnovation" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.linkedin.com/company/flolabs-innovation/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/people/Flo-Labs-RD/61572285432918/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/flolabsinnovations/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@flomadlabs" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.reddit.com/user/FloLabs_Innovations/" target="_blank" rel="noopener">Reddit</a></li></ul></div>
+    </div>
+    <div class="foot-end">
+      <span class="prosper">Live Long and Prosper.</span>
+      <small>FloLabs Innovations Group</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var d=document,root=d.documentElement;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var staticMode=/[?&]static=1/.test(location.search);
+root.classList.add('js');
+if(staticMode)root.classList.add('static');
+function $(s,c){return (c||d).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+/* theme */
+var saved=store('bcu-theme');
+if(saved==='dark'||saved==='light')root.setAttribute('data-theme',saved);
+var tb=$('#theme-btn');
+function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)}
+if(tb){
+  tb.setAttribute('aria-pressed',String(isDark()));
+  tb.addEventListener('click',function(){
+    var next=isDark()?'light':'dark';
+    root.setAttribute('data-theme',next);store('bcu-theme',next);
+    tb.setAttribute('aria-pressed',String(next==='dark'));
+  });
+}
+
+/* header: hairline after scroll, hide on scroll down, show on scroll up */
+var head=$('.site-head'),lastY=0,tick=false;
+function onScroll(){
+  var y=window.scrollY||0;
+  if(head){
+    var menuOpen=$('#menu')&&!$('#menu').hidden;
+    head.classList.toggle('is-scrolled',y>8);
+    head.classList.toggle('is-top',y<=8&&!menuOpen&&!!$('.hero'));
+    head.classList.toggle('is-hidden',!menuOpen&&y>600&&y>lastY+4);
+    if(y<lastY-4||y<600)head.classList.remove('is-hidden');
+  }
+  lastY=y;tick=false;
+}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+
+/* mobile menu */
+var mb=$('#menu-btn'),menu=$('#menu');
+function setMenu(open){
+  if(!mb||!menu)return;
+  mb.setAttribute('aria-expanded',String(open));
+  mb.setAttribute('aria-label',open?'Close menu':'Open menu');
+  if(head){if(open)head.classList.remove('is-top');else onScroll()}
+  if(open){menu.hidden=false;requestAnimationFrame(function(){menu.classList.add('is-open')});d.body.style.overflow='hidden'}
+  else{menu.classList.remove('is-open');d.body.style.overflow='';setTimeout(function(){if(mb.getAttribute('aria-expanded')==='false')menu.hidden=true},reduce?0:300)}
+}
+if(mb&&menu){
+  mb.addEventListener('click',function(){setMenu(mb.getAttribute('aria-expanded')!=='true')});
+  $$('a',menu).forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&mb.getAttribute('aria-expanded')==='true'){setMenu(false);mb.focus()}});
+  matchMedia('(min-width: 900px)').addEventListener('change',function(e){if(e.matches)setMenu(false)});
+}
+
+/* case-study rail */
+var rail=$('#rail'),prev=$('#rail-prev'),next=$('#rail-next'),count=$('#rail-count'),ticks=$$('#rail-ticks .tick'),pauseBtn=$('#rail-pause');
+if(rail){
+  var cards=$$('.mcard',rail);          /* every project, in source order */
+  var shown=cards.slice();              /* the cards currently in the carousel (category filter) */
+  var cn=navigator.connection,lite=!!(cn&&(cn.saveData||/(^|-)2g$/.test(cn.effectiveType||'')));
+  var motionOK=!reduce&&!lite&&'IntersectionObserver' in window;   /* videos only ever play when motion is welcome */
+  var paused=store('bcu-cards')==='paused',refresh=null;
+  /* media: crossfade slides and videos run only while a card is on screen (inside the rail AND the viewport).
+     Playback is capped: at most 3 videos play at once (the three most visible cards), a video is only fetched when it is
+     allowed to play, and a video that has been off screen for 5 s releases its buffer (and remembers where it was).
+     Filtered-out cards count as off screen. Data-saver / 2G connections and reduced motion keep the still artwork. */
+  if('IntersectionObserver' in window){
+    var vis=new Map(),CAP=3;
+    var play=function(v){
+      clearTimeout(v._rel);
+      if(!v.getAttribute('src')&&v.dataset.src){
+        if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;
+        v.addEventListener('playing',function(){v.classList.add('is-live')},{once:true});
+        v.addEventListener('error',function(){v.removeAttribute('src');v.load();v.classList.remove('is-live')},{once:true});
+        if(v._t)v.addEventListener('loadedmetadata',function(){try{v.currentTime=v._t%(v.duration||1)}catch(e){}},{once:true});
+        v.src=v.dataset.src;
+      }
+      var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
+    };
+    var stop=function(v){
+      if(!v.getAttribute('src'))return;
+      v.pause();clearTimeout(v._rel);
+      v._rel=setTimeout(function(){v._t=v.currentTime;v.removeAttribute('src');v.load();v.classList.remove('is-live')},5000);
+    };
+    refresh=function(){
+      var on=[];
+      cards.forEach(function(c){var st=vis.get(c)||{},o=!c.hidden&&!!(st.rail&&st.view);c.classList.toggle('is-off',!o);if(o)on.push({c:c,r:Math.min(st.rr||0,st.vr||0)})});
+      on.sort(function(a,b){return b.r-a.r});
+      var allow=new Set(paused?[]:on.slice(0,CAP).map(function(x){return x.c}));
+      cards.forEach(function(c){var v=c.querySelector('video.vid');if(!v||!motionOK)return;if(allow.has(c))play(v);else stop(v)});
+    };
+    var mk=function(root,key){return new IntersectionObserver(function(es){es.forEach(function(e){var st=vis.get(e.target)||{};st[key]=e.isIntersecting&&e.intersectionRatio>=.45;st[key==='rail'?'rr':'vr']=e.intersectionRatio;vis.set(e.target,st)});refresh()},{root:root,threshold:[0,.45,.6,.8,1]})};
+    var ioR=mk(rail,'rail'),ioV=mk(null,'view');
+    cards.forEach(function(c){c.classList.add('is-off');ioR.observe(c);ioV.observe(c)});
+  }
+  /* pause / resume the card animations (shown only when something can move) */
+  function setPaused(p,keep){
+    paused=p;rail.classList.toggle('is-paused',p);
+    if(pauseBtn){pauseBtn.dataset.state=p?'paused':'playing';pauseBtn.setAttribute('aria-label',p?'Play card animations':'Pause card animations')}
+    if(keep)store('bcu-cards',p?'paused':'playing');
+    if(refresh)refresh();
+  }
+  if(pauseBtn){
+    if(motionOK){pauseBtn.hidden=false;pauseBtn.addEventListener('click',function(){setPaused(!paused,true)});if(paused)setPaused(true)}
+  }
+  function step(){var c=shown[0]||cards[0];return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(rail).columnGap||16):300}
+  function update(){
+    var n=shown.length,max=rail.scrollWidth-rail.clientWidth-2,fits=max<=0;
+    if(prev)prev.disabled=rail.scrollLeft<=2;
+    if(next)next.disabled=rail.scrollLeft>=max;
+    var cur=fits?0:rail.scrollLeft>=max?n-1:Math.min(n-1,Math.max(0,Math.round(rail.scrollLeft/step())));
+    if(count)count.textContent=fits&&n<cards.length?n+(n===1?' project':' projects'):(cur+1)+' of '+n;
+    ticks.forEach(function(t){if(!t.hidden&&cards[+t.dataset.i]===shown[cur]&&!fits)t.setAttribute('aria-current','true');else t.removeAttribute('aria-current')});
+  }
+  function go(dir){rail.scrollBy({left:dir*step(),behavior:reduce?'auto':'smooth'})}
+  if(prev)prev.addEventListener('click',function(){go(-1)});
+  if(next)next.addEventListener('click',function(){go(1)});
+  rail.addEventListener('scroll',function(){requestAnimationFrame(update)},{passive:true});
+  rail.addEventListener('keydown',function(e){
+    if(e.target!==rail)return;
+    if(e.key==='ArrowRight'){e.preventDefault();go(1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}
+    if(e.key==='Home'){e.preventDefault();rail.scrollTo({left:0,behavior:reduce?'auto':'smooth'})}
+    if(e.key==='End'){e.preventDefault();rail.scrollTo({left:rail.scrollWidth,behavior:reduce?'auto':'smooth'})}
+  });
+  ticks.forEach(function(t){t.addEventListener('click',function(){var c=cards[+t.dataset.i];if(c)rail.scrollTo({left:c.offsetLeft-parseFloat(getComputedStyle(rail).paddingLeft||0),behavior:reduce?'auto':'smooth'})})});
+  addEventListener('resize',update);
+
+  /* category filter: the page's cards carry data-cat (generated from the one projects file); hidden cards are removed from layout
+     and from video playback. No reload, no extra animation (a 0.14 s fade, none under reduced motion). */
+  var fbar=$('#rail-filter'),chips=$$('.rf-chip',fbar||d),fstat=$('#rf-status'),ftimer=0,fkey='all';
+  function title(c){return c.querySelector('h3').textContent}
+  function applyFilter(key,announce){
+    shown=cards.filter(function(c){return key==='all'||c.dataset.cat===key});
+    var n=shown.length;
+    cards.forEach(function(c){c.hidden=shown.indexOf(c)<0});
+    shown.forEach(function(c,i){c.setAttribute('aria-label',(i+1)+' of '+n+': '+title(c))});
+    ticks.forEach(function(t){var c=cards[+t.dataset.i],i=shown.indexOf(c);t.hidden=i<0;if(i>=0)t.setAttribute('aria-label','Go to '+(i+1)+' of '+n+': '+title(c))});
+    rail.setAttribute('aria-label','Case studies, '+n+(n===1?' project':' projects'));
+    chips.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cat===key))});
+    rail.scrollLeft=0;update();if(refresh)refresh();
+    if(announce&&fstat){var b=chips.filter(function(x){return x.dataset.cat===key})[0];fstat.textContent='Showing '+n+(n===1?' project':' projects')+(key==='all'||!b?'':' in '+b.firstChild.textContent.trim())}
+  }
+  if(fbar&&chips.length){
+    fbar.hidden=false;
+    chips.forEach(function(b){b.addEventListener('click',function(){
+      var key=b.dataset.cat;
+      if(key===fkey)return;                       /* compare with the chosen filter, not the one currently drawn */
+      fkey=key;clearTimeout(ftimer);
+      chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+      if(reduce){applyFilter(key,true);return}
+      rail.classList.add('is-switching');
+      ftimer=setTimeout(function(){applyFilter(key,true);rail.classList.remove('is-switching')},140);
+    })});
+  }
+  update();
+}
+
+/* career tabs (roving tabindex, arrow keys, Home/End) */
+var tablist=$('.ctab-list');
+if(tablist){
+  var tabs=$$('[role=tab]',tablist);
+  function select(t,focus){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;
+      var p=d.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;
+    });
+    if(focus)t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t)});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,n=null;
+      if(k==='ArrowDown'||k==='ArrowRight')n=tabs[(i+1)%tabs.length];
+      else if(k==='ArrowUp'||k==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+      else if(k==='Home')n=tabs[0];else if(k==='End')n=tabs[tabs.length-1];
+      if(n){e.preventDefault();select(n,true)}
+    });
+  });
+}
+
+/* scroll reveals: content is visible by default. Hiding only starts once the observer is live,
+   anything already in view is shown at once, and a timer plus scroll/hash events reveal the rest. */
+var rvs=$$('.rv');
+function revealAll(){rvs.forEach(function(el){el.classList.add('in')})}
+if(!staticMode&&!reduce&&'IntersectionObserver' in window&&rvs.length){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0});
+  rvs.forEach(function(el){
+    var r=el.getBoundingClientRect();
+    if(r.top<innerHeight&&r.bottom>0)el.classList.add('in');
+  });
+  root.classList.add('rv-on');
+  rvs.forEach(function(el){if(!el.classList.contains('in'))io.observe(el)});
+  setTimeout(revealAll,6000);            /* failsafe: nothing stays hidden */
+  addEventListener('hashchange',revealAll);
+  addEventListener('beforeprint',revealAll);
+}else revealAll();
+
+/* hero image fallback: if the photo fails, hide the broken-image glyph; the dark hero stays readable */
+var hi=$('.hero-poster img');
+if(hi){var hf=function(){hi.style.visibility='hidden'};hi.addEventListener('error',hf);if(hi.complete&&!hi.naturalWidth)hf()}
+/* testimonial video: attach on first approach */
+var tv=$('#testimonial video[data-src]');
+if(tv){
+  var attach=function(){if(!tv.src){tv.src=tv.dataset.src;tv.preload='metadata'}};
+  if('IntersectionObserver' in window){var o2=new IntersectionObserver(function(es){if(es[0].isIntersecting){attach();o2.disconnect()}},{rootMargin:'400px'});o2.observe(tv)}else attach();
+}
+
+})();
+</script>
+</body>
+</html>
